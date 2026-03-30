@@ -1,0 +1,593 @@
+%PDF-1.4
+%öäüß
+1 0 obj
+<<
+/Type /Catalog
+/Version /1.4
+/Pages 2 0 R
+/Metadata 3 0 R
+/StructTreeRoot 4 0 R
+/MarkInfo 5 0 R
+/Lang (en)
+/ViewerPreferences 6 0 R
+/Outlines 7 0 R
+>>
+endobj
+8 0 obj
+<<
+/Title (Student Capstone Project: Titanic Data Analysis Report Prepared by: faisal alharf Dataset: Titanic Passenger Records 1. Introduction The objective of this project was to analyze the Titanic dataset to identify the key factors that influenced passenger)
+/Creator (Canva)
+/Producer (Canva)
+/CreationDate (D:20260330171651+00'00')
+/ModDate (D:20260330171651+00'00')
+/Keywords (DAHFcdvEK_g,BAEdwwTH5I4,0)
+/Author (xm 307)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Kids [9 0 R]
+/Count 1
+>>
+endobj
+3 0 obj
+<<
+/Length 3217
+/Type /Metadata
+/Subtype /XML
+>>
+stream
+<?xpacket begin="ï»¿" id="W5M0MpCehiHzreSzNTczkc9d"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <rdf:Description rdf:about=""
+      xmlns:dc="http://purl.org/dc/elements/1.1/"
+      xmlns:pdf="http://ns.adobe.com/pdf/1.3/"
+      xmlns:xmp="http://ns.adobe.com/xap/1.0/"
+      xmlns:pdfuaid="http://www.aiim.org/pdfua/ns/id/"
+    dc:language="en"
+    pdf:Producer="Canva"
+    xmp:CreateDate="2026-03-30T17:16:51.943Z"
+    pdfuaid:part="1">
+    <dc:title>
+      <rdf:Alt>
+        <rdf:li xml:lang="x-default">Student Capstone Project: Titanic Data Analysis Report Prepared by: faisal alharf Dataset: Titanic Passenger Records 1. Introduction The objective of this project was to analyze the Titanic dataset to identify the key factors that influenced passenger</rdf:li>
+        <rdf:li xml:lang="en">Student Capstone Project: Titanic Data Analysis Report Prepared by: faisal alharf Dataset: Titanic Passenger Records 1. Introduction The objective of this project was to analyze the Titanic dataset to identify the key factors that influenced passenger</rdf:li>
+      </rdf:Alt>
+    </dc:title>
+  </rdf:Description>
+</rdf:RDF>
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                           
+<?xpacket end="w"?>
+endstream
+endobj
+4 0 obj
+<<
+/Type /StructTreeRoot
+/K [10 0 R]
+/ParentTree 11 0 R
+/ParentTreeNextKey 1
+>>
+endobj
+5 0 obj
+<<
+/Marked true
+>>
+endobj
+6 0 obj
+<<
+/Type /ViewerPreferences
+/DisplayDocTitle true
+>>
+endobj
+7 0 obj
+<<
+/Type /Outlines
+/First 12 0 R
+/Last 12 0 R
+/Count 1
+>>
+endobj
+9 0 obj
+<<
+/Type /Page
+/Resources <<
+/ProcSet [/PDF /Text /ImageB /ImageC /ImageI]
+/ExtGState 13 0 R
+/XObject <<
+/X7 14 0 R
+>>
+>>
+/MediaBox [0.0 7.8299813 595.5 850.07996]
+/Contents 15 0 R
+/StructParents 0
+/Tabs /S
+/Parent 2 0 R
+/BleedBox [0.0 7.8299813 595.5 850.07996]
+/TrimBox [0.0 7.8299813 595.5 850.07996]
+/CropBox [0.0 7.8299813 595.5 850.07996]
+/Rotate 0
+/Annots []
+>>
+endobj
+10 0 obj
+<<
+/Type /StructElem
+/S /Document
+/P 4 0 R
+/K [16 0 R]
+>>
+endobj
+11 0 obj
+<<
+/Limits [0 0]
+/Nums [0 [17 0 R]
+]
+>>
+endobj
+12 0 obj
+<<
+/Title (Student Capstone Project: Titanic Data Analysis Report Prepared by: faisal alharf Dataset: Titanic Passenger Records 1. Introduction The objective of this project was to analyze the Titanic dataset to identify the key factors that influenced passenger survival. As a junior data analyst, I built a full data pipeline to clean the raw data, engineer new features, and perform mathematical analysis. The primary question addressed is: "Which passenger characteristics \(social class, age, gender, and family size\) were most strongly associated with survival?" 2. Data Cleaning Summary The raw data was "messy" and required several preprocessing steps to ensure the integrity of the analysis: Missing Values: The Age column had significant missing data, which I filled using the median value to minimize the impact of outliers. The Embarked column was filled with the mode \(the most frequent port\). Irrelevant Data: The Cabin column was dropped as more than 75% of the values were missing, making it unreliable for statistical analysis. Outlier Management: To prevent extreme ticket prices from skewing the results, I identified outliers in the Fare column and capped them at the 99th percentile. This ensured that a few very expensive tickets didn't distort the average calculations. Data Types: I converted Survived and Pclass into categorical types to reflect their actual nature as discrete groups rather than continuous numbers. 3. Feature Engineering Summary To extract deeper insights, I created several new features based on domain knowledge: FamilySize & IsAlone: By combining SibSp \(siblings/spouses\) and Parch \(parents/children\), I created a FamilySize feature. This helps determine if traveling in a group influenced survival compared to being IsAlone. Age_Pclass \(Interaction\): I multiplied Age by Pclass. This feature captures the combined effect of age and social status, testing the hypothesis that elderly passengers in lower classes were at the highest risk. Fare_log \(Log Transformation\): Since ticket prices were highly skewed \(most were cheap, very few were very expensive\), I applied a log transformation using np.log1p\(\). This normalized the distribution for better visualization and analysis. Encoding: I used One-Hot Encoding for gender and port of embarkation, and Ordinal Encoding for age groups, converting categorical text into a format suitable for mathematical operations. 4. Key Findings & Visualizations Through Exploratory Data Analysis \(EDA\), three major patterns emerged: The Priority of Gender: Females had a significantly higher survival rate than males. This aligns with the historical "women and children first" evacuation policy. The Impact of Social Class: There was a clear "survival hierarchy." 1st Class passengers had a survival rate much higher than those in 3rd Class, regardless of age. Fare as a Predictor: My analysis showed a strong positive correlation between the fare paid and the likelihood of survival. The higher the ticket price, the more likely the passenger was to be saved. \(Note: In your actual report, please insert a screenshot of the Dashboard created in the 03_eda.ipynb file here\). 5. Mathematical Verification Using NumPy, I performed manual calculations to verify the statistical properties of the data. By avoiding high-level Pandas functions, I manually calculated the Mean and Standard Deviation of the survival rates. Furthermore, I used Broadcasting to manually standardize features and calculated the Cosine Similarity between extreme records \(the richest vs. poorest passengers\), which mathematically proved how different their profiles were. 6. Conclusion & Next Steps This project successfully demonstrates that survival on the Titanic was not random but was heavily influenced by gender, social class, and family dynamics. Next Steps: If given more time, I would: Perform Text Mining on the Name column to extract titles like "Master" or "Doctor" to see if professional status played a role. Implement Machine Learning models \(like Logistic Regression or Random Forest\) to predict survival for unknown passengers based on the features engineered in this project.)
+/Dest [9 0 R /Fit]
+/Parent 7 0 R
+>>
+endobj
+13 0 obj
+<<
+/G3 18 0 R
+>>
+endobj
+14 0 obj
+<<
+/Length 143
+/Type /XObject
+/Subtype /Form
+/Resources <<
+/ProcSet [/PDF /Text /ImageB /ImageC /ImageI]
+/ExtGState 19 0 R
+/XObject <<
+/X6 20 0 R
+>>
+>>
+/BBox [0 0 2482 3510]
+/Group 21 0 R
+/Filter /FlateDecode
+>>
+stream
+xœmÎ±
+Â0àýŠ›’\’¦é¨U:uˆ‹®RlqPIìû#W)È-ÿqÇw—¡·e¾—a¦]ßÂ!ë£U+G®b£B©\qÚàCß"Ã)¶ëH²½j†;˜¤ŽÝ7”	ºs4½þªOÌÖ	?"!!ƒ‡)D²^<ixŸðóä—µ©ÏöÏeð®0|
+endstream
+endobj
+15 0 obj
+<<
+/Length 149
+/Filter /FlateDecode
+>>
+stream
+xœ•Ž»Â0E÷ûž‘ÈËiF(¨S‡²ÀŠ*Zu((¡ÿ/”€€ìåZº:ÇÂ°ÏCŠ-?ÏÒ*¡œ÷+ê&ÈuœÇþÔÍ´i*¤¶)J-Œ%¶Êv–â‡.Ø5Xhc3öº	šÒîëgˆdÍ4Ü¾œ/HkÃ	Ügj‹öÿWRA%ã#ü2Ê££íõ¥¹´ß?w
+endstream
+endobj
+16 0 obj
+<<
+/Type /StructElem
+/S /Part
+/P 10 0 R
+/Pg 9 0 R
+/K 17 0 R
+>>
+endobj
+17 0 obj
+<<
+/Type /StructElem
+/S /H1
+/P 16 0 R
+/T (Student Capstone Project: Titanic Data Analysis Report Prepared by: faisal alharf Dataset: Titanic Passenger Records 1. Introduction The objective of this project was to analyze the Titanic dataset to identify the key factors that influenced passenger survival. As a junior data analyst, I built a full data pipeline to clean the raw data, engineer new features, and perform mathematical analysis. The primary question addressed is: "Which passenger characteristics \(social class, age, gender, and family size\) were most strongly associated with survival?" 2. Data Cleaning Summary The raw data was "messy" and required several preprocessing steps to ensure the integrity of the analysis: Missing Values: The Age column had significant missing data, which I filled using the median value to minimize the impact of outliers. The Embarked column was filled with the mode \(the most frequent port\). Irrelevant Data: The Cabin column was dropped as more than 75% of the values were missing, making it unreliable for statistical analysis. Outlier Management: To prevent extreme ticket prices from skewing the results, I identified outliers in the Fare column and capped them at the 99th percentile. This ensured that a few very expensive tickets didn't distort the average calculations. Data Types: I converted Survived and Pclass into categorical types to reflect their actual nature as discrete groups rather than continuous numbers. 3. Feature Engineering Summary To extract deeper insights, I created several new features based on domain knowledge: FamilySize & IsAlone: By combining SibSp \(siblings/spouses\) and Parch \(parents/children\), I created a FamilySize feature. This helps determine if traveling in a group influenced survival compared to being IsAlone. Age_Pclass \(Interaction\): I multiplied Age by Pclass. This feature captures the combined effect of age and social status, testing the hypothesis that elderly passengers in lower classes were at the highest risk. Fare_log \(Log Transformation\): Since ticket prices were highly skewed \(most were cheap, very few were very expensive\), I applied a log transformation using np.log1p\(\). This normalized the distribution for better visualization and analysis. Encoding: I used One-Hot Encoding for gender and port of embarkation, and Ordinal Encoding for age groups, converting categorical text into a format suitable for mathematical operations. 4. Key Findings & Visualizations Through Exploratory Data Analysis \(EDA\), three major patterns emerged: The Priority of Gender: Females had a significantly higher survival rate than males. This aligns with the historical "women and children first" evacuation policy. The Impact of Social Class: There was a clear "survival hierarchy." 1st Class passengers had a survival rate much higher than those in 3rd Class, regardless of age. Fare as a Predictor: My analysis showed a strong positive correlation between the fare paid and the likelihood of survival. The higher the ticket price, the more likely the passenger was to be saved. \(Note: In your actual report, please insert a screenshot of the Dashboard created in the 03_eda.ipynb file here\). 5. Mathematical Verification Using NumPy, I performed manual calculations to verify the statistical properties of the data. By avoiding high-level Pandas functions, I manually calculated the Mean and Standard Deviation of the survival rates. Furthermore, I used Broadcasting to manually standardize features and calculated the Cosine Similarity between extreme records \(the richest vs. poorest passengers\), which mathematically proved how different their profiles were. 6. Conclusion & Next Steps This project successfully demonstrates that survival on the Titanic was not random but was heavily influenced by gender, social class, and family dynamics. Next Steps: If given more time, I would: Perform Text Mining on the Name column to extract titles like "Master" or "Doctor" to see if professional status played a role. Implement Machine Learning models \(like Logistic Regression or Random Forest\) to predict survival for unknown passengers based on the features engineered in this project.)
+/E (Student Capstone Project: Titanic Data Analysis Report Prepared by: faisal alharf Dataset: Titanic Passenger Records 1. Introduction The objective of this project was to analyze the Titanic dataset to identify the key factors that influenced passenger survival. As a junior data analyst, I built a full data pipeline to clean the raw data, engineer new features, and perform mathematical analysis. The primary question addressed is: "Which passenger characteristics \(social class, age, gender, and family size\) were most strongly associated with survival?" 2. Data Cleaning Summary The raw data was "messy" and required several preprocessing steps to ensure the integrity of the analysis: Missing Values: The Age column had significant missing data, which I filled using the median value to minimize the impact of outliers. The Embarked column was filled with the mode \(the most frequent port\). Irrelevant Data: The Cabin column was dropped as more than 75% of the values were missing, making it unreliable for statistical analysis. Outlier Management: To prevent extreme ticket prices from skewing the results, I identified outliers in the Fare column and capped them at the 99th percentile. This ensured that a few very expensive tickets didn't distort the average calculations. Data Types: I converted Survived and Pclass into categorical types to reflect their actual nature as discrete groups rather than continuous numbers. 3. Feature Engineering Summary To extract deeper insights, I created several new features based on domain knowledge: FamilySize & IsAlone: By combining SibSp \(siblings/spouses\) and Parch \(parents/children\), I created a FamilySize feature. This helps determine if traveling in a group influenced survival compared to being IsAlone. Age_Pclass \(Interaction\): I multiplied Age by Pclass. This feature captures the combined effect of age and social status, testing the hypothesis that elderly passengers in lower classes were at the highest risk. Fare_log \(Log Transformation\): Since ticket prices were highly skewed \(most were cheap, very few were very expensive\), I applied a log transformation using np.log1p\(\). This normalized the distribution for better visualization and analysis. Encoding: I used One-Hot Encoding for gender and port of embarkation, and Ordinal Encoding for age groups, converting categorical text into a format suitable for mathematical operations. 4. Key Findings & Visualizations Through Exploratory Data Analysis \(EDA\), three major patterns emerged: The Priority of Gender: Females had a significantly higher survival rate than males. This aligns with the historical "women and children first" evacuation policy. The Impact of Social Class: There was a clear "survival hierarchy." 1st Class passengers had a survival rate much higher than those in 3rd Class, regardless of age. Fare as a Predictor: My analysis showed a strong positive correlation between the fare paid and the likelihood of survival. The higher the ticket price, the more likely the passenger was to be saved. \(Note: In your actual report, please insert a screenshot of the Dashboard created in the 03_eda.ipynb file here\). 5. Mathematical Verification Using NumPy, I performed manual calculations to verify the statistical properties of the data. By avoiding high-level Pandas functions, I manually calculated the Mean and Standard Deviation of the survival rates. Furthermore, I used Broadcasting to manually standardize features and calculated the Cosine Similarity between extreme records \(the richest vs. poorest passengers\), which mathematically proved how different their profiles were. 6. Conclusion & Next Steps This project successfully demonstrates that survival on the Titanic was not random but was heavily influenced by gender, social class, and family dynamics. Next Steps: If given more time, I would: Perform Text Mining on the Name column to extract titles like "Master" or "Doctor" to see if professional status played a role. Implement Machine Learning models \(like Logistic Regression or Random Forest\) to predict survival for unknown passengers based on the features engineered in this project.)
+/Pg 9 0 R
+/K [0]
+>>
+endobj
+18 0 obj
+<<
+/ca 1
+/BM /Normal
+>>
+endobj
+19 0 obj
+<<
+/G3 18 0 R
+>>
+endobj
+20 0 obj
+<<
+/Length 8408
+/Type /XObject
+/Subtype /Form
+/Resources <<
+/ProcSet [/PDF /Text /ImageB /ImageC /ImageI]
+/ExtGState 22 0 R
+/Font 23 0 R
+>>
+/BBox [0 0 2169 2783]
+/Group 24 0 R
+/Filter /FlateDecode
+>>
+stream
+xœÕ]Id¹qî‘n}ñÉ–—K¾´™ÃàN 1@WW—ìƒØjèà›!ÃŒÉÒÿ7‚d<~ä[3³Ú‚ƒ®©Ê|K0–/¾þî½U:j›bzÒOú©ÿŸò:GŸž”d3Ù§ßüøž?¡Ÿþåí‡ßÿöý÷¿°O¿ýŸ÷ßÿ=}üøý/?ÿãË“~úá‡§ç—Ïï¿ÿ§ÿþ¯_ýá÷üÍž>~l¿{þúþûW÷DIÅ¤µ¦§¯ÿñžÊÃþžÿ1úéëï?¼û×¿{úúŸï‰”×)èð¤Ÿ¾þûûZq?ð¢JÞò®ÿ!—?©)…þ‡ìëŒ"²ÖGßÿÒ¾¢UNÁšDË_>·ïŠÁ“æäýÞ}WÆë”3>¤å×V§aÙ´i¿ÿ¨u2òîàƒ¶Ïð%,ãÕÎhcû_^Ê_²²”BÌi=¨h­#Ûßòùy™‡É‘Û˜a²ÉE}º*»Sü•ìTŽ>ê>¨—úœ¨‚Ï9%waPÏ©üÅ+çLÎ^Ø©ô*q”þeORèSºW£v1žÌïßêü´J1PÖ]>}†Ñº¼ýb²»¿çû»1¼$f¿3q2ùd^§á”5ŒK£ò6š=QßŸ‡µ[¬Ô‡w?‘C }$“ò…iï/Õó—¶ Ig|ßï×&VZ%—’lë|l2|cwm‡oN–ö×u~FŸcðá‚ØŽ‡œ@)§÷£¨¤´w&ÃIkõåëû/¿¼KéºP•îÍGùêQ‹h¾Û_³£Üw¶Šß^Å‡çH,Ø‰=ù¹M_°XÙ6£)eæƒ$¢âÛUùHÒÇêŽ'ñpóíçvWzÛrÝ/½ÑTé}PÃ¡3q0½Ù—Ñÿ[C„ÒsÇü.Z"|ËŽ	>w¢[të}k~ÇfÌ¯.ie½ÍÑ^Òr¢±²ñìuÞb(<¨«þƒQ†Â‡¸­G£ÝÓ–níZÞs*‡ð»vµ2‘XÃva·7	ûÏË¯ûÍäÀ¹ºÕ3¿ÏÝvÃŒÛÑýuê¶Ÿí“"3mïÅ×ùXƒ³Ðñ>–ç™ <Y7m%»äõƒé•'ÂcÖúµNÈ6ÃAYžHFéèóôÄO¶€ícŠ––Ÿë+^^plÑjû–=%£¼µFƒŒókæA·'Y§L29‚Í÷¢@Œ1è¹%3Œ¢J.:ˆßÚ¦:•œóûûmM‚£ÉÏýìë¿Ï_§Ã’Ò”ýâI÷®ˆ¿WÞ»¨M:Xaž®¬ î¬SÎf£óhE‚J.Që÷e„üÿ¼~²vQYpr™Æ‹Í	ƒ ¾ˆ<œq|¢DéžÅŒ„©Ž‚Ÿß†ñÊ0~§¯~°é2*³ÌÚþöWx	©œsô>_XSˆ[ë.z•É.*	ŸTÊÚ„ uTNy¨^º*½òEÊÖÂ°xe^òxP¬*a×4÷Ü·)©1‡]!­HGŠ N¼l¢oµòy[EøK[œ"Ö¯õgÞ•ö\”È*t±Ñ(ÒÖ$€•‚%ø ö/_÷•›->`1duD¼6¯£¾²^éLqp}'—'‡W(«¨‚ËÎƒ‡¡'‘”_ì{r—)Š!it¬S¤œ3ÙL9 Iéìb47ž5yaP:§§áŒj§­T[v£¬Î,/¤O]0¢
+Ñ¤›&ÿðîçÍfË(ÁlâÀs*¢‡ž¥àC¾¸DËÁÚ;°Ùüx~4ÿ§*8“ÒCË,xC¡Y¡P_VÃ <)Èãè®(2RYgã4Èák}G±Ym«dÝ¼
+)x:7’UÑy‚§§RÈäÖØMPAg
+çµ¿’¬ÊdÉÝ¦ê—¹›ÀûYIR&ƒ ‰ÿqë©ïÍópÞ)„a›¤ŒóD«@Ü)o²É zue²£R•‡X}|SQÆU]e2*Ž¦æxª²¯ MPÖzÝÝ"p<÷6zã«a7D[|v§jÑ¯œ¿{U ‹âŸ²A¥˜ò€¼w§@ôH_z	ç
+§úvâ>CqKáeŠkÙÅ~ËkuÊ‘&°gÕ5l²$Èhƒ]R.'\Ï—¦ëæö‰ò:ÃIôVåìÈAlfšÿá‘1Añg`Ùä©bí`ÿmhÞë`q_^è§Ñ+g|úœ—°]‚¾DÑtšw‰–We¥)ú’ãyÈ÷q9•ƒKèHÉ;ëª‹?|Â)žz6‹ü·0 å,®sÍÛZÖå¹­t	]^Û—FAuZ9Amª·/…Ht9o[Ä L°U [ðÛ<ÐUö"¨bÝN?³=/(oÈ%8	²Sâú¶¥¶F…€§á|Èõ)§Z$¸¦EŽ¼U>nb÷ëq[N<i-G¯#\MÏŸê‡[,f¬"m}GpŽsa:_üu~ÑŒMdäýüsû¶*±íêúVŽ8¯Æ(NU»Ge’GÅ³køû‘¯ÆJÂ¬z6ýÕÄ.éJ«vUÇ4¸«ŸÕp?ŒC©á8!8Žó.´v+ŽóíAÙÛs¯»¸vÞ‡áÞ0½‚Az“IÝân–|¥j>EåØKËç¸Ño Æ •ÑÛ U·'Y‘MŽð±C;ø®&¨²ƒŒLPÿ¤8ñâV5M·êuµr¬Ü»Œ½>×‹6é®_wÎÝü¥òÔæó·Lºä½ÙŸÖŒ·D¹Qç_Óžþœr”ÝBÈnöFM†Ð[V®¸úƒ2 @”§8õÕAg°*{¯ç†e±åƒ&)<âŒ5šê–°+Q	gÓ
+Š±Ó€p8£‚	yŽ]ÞD.‘shWŽow]øUbN:ô¹Â±§¼$‰î9LF@×¦º½+âGr^‚ùï~WTKTnvòÚ8ÁcFwÕF¥‰, %ÛŽ{ŒÄ~Â)¢ü\5{Ca*km4ÔkC}Û¨Š'ÐGä‚J6z›‹Š‘˜WÓ5A–‰—H`ÞBŒ€šäx¯tAo·`5–]—r‚ðÍ]ÙŒ”äÆÞ( *2Xáâ’ì„Qr)ç÷‰J»àm†°¥-Œ 3sœcTÊÆ‚ÔPœ¹[§´I9£C° £B0ÑÉÍ›eíe¬'R‚£UŒ^'°âr”bŸYèå	‘s±Öó ¤U
+¤Pv@&@ÐŽ³Sa­ÓÇ/¬X$#ä=BPv»@
+ Ôøg^~±€eÇ‰‰ÌJ'ê¾…ûkSO‚DHXÆ\u)¢Uy†K¸¯ë%:Û²îr¼í¼Ïº\b‰ÌØcà¨tïs«ð»Åöj†çÄÂMóØ 8•éI±³¡ãD_\	²Äs¿Ç’x‰ MñJº`•£!¦]ðRpIé!åÚ“\“‹1mÑÄ6+Ÿ!<@ 
+=Û¬Á:5‡n PØQÉ	Ðð-‹äUfÅÙ?¤›’g)”£ÙñyÒÙƒ>;3Aì#'<¡7$­	Àè¬©$?³F=U¶<t”°ã\6n'¯‚„ì"¦M,­2Þ§	ªé¨¶çHq7mbÜOhx¾û›ïþJh±Õâ‚üä§ÍàS1{†6%“Ù³!Íy¿Lž)‘7·+|X'N#EçìÖfNŠéµ€•Ë²‚.šsOÊ¤h@¬ó|~Þö+¼
+ÎEàˆFëIÖ˜‰Ð]‘<Uwû9#3é¢óåÀˆ÷2©<¹LçÐ<ÈÛ‘Šó}¸Í!€oÎP"Æ=é­NIÑ;>¢N“D¹.íÛÍ¾vÆ_ÇM#n~3k¥µ*ÇH,†Q4&„Ø: ¶$öî‚4(¸•®$9o‘ƒtHÒ ã@V±7;Ûôn*Ò¶é\G•ØOÞ@Zc¯Ÿ$-ÇFx+‹ÕÝ»V
+PsIØ‹ÔD_LtÖ^1ë4å%NÄˆ¹Û§N£ƒÝ†ÎÖ,FÌŒ³¿ÏrZDüè6ZÆœR€`I£mùâ‘Þp¢U2FE«ç'Û¶$XšÆ(R—uÊÇ¶KÆØU$8g¯$`o¤„ô‡áŠUžÈœì#÷¶Õ¨ŒI6zrŠ¬[mã•;ûáÝß¶ÉÚœgò,ð`|bVÉÔŽó˜Ù² î\OX-°ƒ¨ÙµG²N;V5\Um˜1>ñj'?šè¥ü7êK
+µ>L3Í,ƒˆÈñÐ*)!jÄêò&eIûž4\/´¶K¯xI‡ÄÐzAzþµæ}V‹ x¥ä‡Í@ƒ]¢–æ{Å9ÏÉj÷Ìè2Q“ØYF#ÂšSÖT&…$@«rt¡§áF¬mÔ•VÏ	OÑ•ËÒ5EÄÿ
+0Ôhyèó§ú4ö~¤V–Hžh£a¿).í sõõYyÐ]Ÿñg=JöV¼7UÙãµJÆ™	ûÁduÏ_¦b°ßÀ]±$!ÿ¥Ø×:pŠhåIÌ©Èân…m8Ñ)Mz™Ç BKäNTšœkRœµW7®§¤ùczo²”ÚÔ–øOû´³ vs‚;OÛâŠxeµ]´¿°è£rqÂ3V	mÄáLøác†ßU0+2Ñw@'×˜"%î!P}'.x‡”b½Ê6!_C y5øpŒ“÷MþÐ÷Æä5™y#~ÆEÕ\Pÿ°V™ôLd”'²B¢Øz•ˆQ_œz~¬r>ï!}3`Ìz#Œ:¥FA8àµIœ±† ÈPÔ°9¨³Õc1HÎžMÆ¢fíT¶ai„ ´âÏˆ›×sPXd	òÄ7³ëp3Ï£[kn[C(+=çµ1 Å"øæÚÉ¬š‰]~ß Ö	§ÍQ¥ÙÕyT`}#üLHÁ¤@èìßF*¨1k,L”ÅÅþUºÁ—½ú­eŠ»Óh¸)Ï¾yð÷îc”UÞXñôÿ›í0°ÓíA?l‡ _¹Ÿí`c«»=†XúvDE^[€ÑÖ°Æl=Ñ2ˆk¼0lmÚ³ácî³•zfÎÞÄ¯†à´Š~ˆAZô^ó¢´D£;EœÍwè¸»¾Â7¡?Œ¤âR:Åþê¬=ÀnKNN¨ÓN[Ôà@,xBÅxùg)³‰q&àÓ–y`K€B§tÀØ ÐðîçØÜ
+ppŠ™È3f8£²v¯ÑgíC‚ÒÙBÄ2GÃ•ËwK–Š—¹ƒÂÌXìûÀ£u®“G'ÙÙ”€
+ b`}ZV:Ú€Ä4±ÈÍ¢™ÜQNEë#è¨¶å‹ü3J¨¹2>ôB…â*_ÀÂ„âÛ¼hz®+ê‰ë¥GY¢0:rUfý"ãeÆ;Ž$Ÿ’ðÛ!™èÏÇÕD9`20%ß¥ NX˜ÊKj£Êê/†u!§
+Ž¥Œb}zºÃZµá`~ö-£
+¨+Ó´½‘¬ª’·hc^'t<+èBYÂ`Œ:àAb¼Ôômû¶G6†o\±Ç«^<Ö=å´`[ ž¸ê<s$¤‰ñl›‘´ryúæ[Cq¬IPANJ"Ó¼Hqˆ^Ìz ­ù€Â{½2qHÊcø3‘ãl`V×ÀN?­þ;æ6g¥÷1*Ôéôû¸¦t°Ï([ÎøÊ“’€g^¬Éb.îPÍÑbÈ‘×–æ7ÀØœ‘ïŒ	÷Ãæ%.)ôK‰kQY“žÝ…8¿B·HEçòzt•šµf¢Á5etìkay[ÏªJ!ùUÒ)÷ŽFPphlŒygÁl’ía’”c(¨|ÿ:í8Ð^ï$•Ÿ
+¥Æzbc]$1á·Àv{u(X•êcràl(3yŠ¶I™ß¦4î`± 4=ŠóÖcÌ2asÜ) EÉ6·#D‡”Ò=¯h‚ž‘W½øHxj“&£/ä¤˜îŽÞäñbŽ@Ÿa.¤Ãþ;k*‹s¶wº˜:À…÷P¾]vh‚Ó°w'US–óìÖj†¯°.ª)^É ˆQ›Î‘…vBñ8Ö6X°
+}ÅônŠ“C„ Ÿ ÂÅú!L×9Ø[ù¹˜Ta‹Ï¬5 À-åYSQÔqá]Nj¤ô‰æ),V©.Ûs?€û´¤nfg«€j{@HsÒé
+·©ôXöµ—rÕU‡qƒkáDß“–RÌ~ªxÄû†ÇÜ›pßµÍM€óä•Àöq*y¨V†æ\þašl¥ísÿ>«2V£W¾Þ§Z?k¯ Û€-•ÉÅÏ[¼ˆû+yl­8
+zNXkUò”ÀVI„Œ.fOÛØñÃûl§01t
+[Ü¢½:cède\²ÀÐyX†èu<u:]…ˆÕL.g0ŠWX>r 7Bˆ1†t”lOxa[“–Å8hç$’Þ|)$>¯¾ÉÒ[°ôó@S¬ŠU”(Ø«žòJ¤¹³Áµ˜jª7†agŠùšÙÇÆš+ø-ÒNß`…\Œo5‘CÖÜ­Ü¡È°d”*éìudùkC¿#yhíÒ÷°ôhÜb— =‚Nbµ~ÀÆ¾™z«¯Þ,wio¬Â²Åží˜Y•ÙŸZbžÆK(Ç¶1ÿ÷ÉJBÆ‰-k-H1)T¯˜ß[T®5ûôhƒ¶Vhq®Ù‹hO½7NÞ‹wÙÎznm86=A‰'×¡«FC¿5Ä¹Šói85îÎ#ÎIZX8 ·HµÉÀ‡€WOÝ¿:*IÎpžy™1 ÂÈ…$. ìÒÍ„eÍŸÖFÌÀJ·Ê ûôd¸Ë×8Êc=×¯S»$òªDTðÎz' !s±Ó.÷i8‰³’ƒ§0RÉ$äö‰bÚó<ã{[åÍÂ'd¢e
+XÔ6»RˆGguÀ÷_šï¯(IÇ4Ô1à‚­›cDnôËíÙþ¤û~=RÖÌstØOónˆl±
+—FÎòÔèMøi¸‚g4÷EîŸ”‘Õ_£×Îç÷±TÇu<’»þRÂùÔw¢Ì:Å&{®›ºbÙÖ–Ú™uÑËò¦@ªt¿‡$Ö	ßfæÿû2õZ0ð+¹Æ^#,½!­tŸäM#ý¥°;œãvˆxÞDÊRMFdÉCqÔ>©e»õ÷9ý(Yí=vs¼ƒƒ³Ûiöí5»’w›‚ÓËRæ)x#néî’Ônd”ófˆ‘nnl¾ß`÷Ž>å›o—îªÜ+˜¼ùŠ«$±‹-|±;ó¸}Øk›0oéúÚÁ2 =Ò)—„•!\A*®%Ö“D—¤	¯´Ù:PZK€E^eN$ŠGÔµ>n±”Wóð©®jZûhƒ!i×«’}ð[E­¢Æ—€(š»b¸u¸1îª|¹-FÞ,3+–ÆOõ"ÒT¦·ª“ë‡.möx|€{»WG&®µ™3XWmi»÷¼ÕEb5²„å§kŸ8è`SyÜ¦Ó>ä3çÁ²hßzçò[cˆ;zÎ)ï£ƒ{@¶;…8PûŒü
+’³$>ÚGdÂý¸Ù©u	ÚŸl‚æP?ª±
+BÕ{s‹Üþz«brÌì€¿™½ëpþy´~Iœ”“s#4K5ÐË×ÏY5f °Ùdtœ¯Ì§yTnŠhôÔÕS)ÙbÄ‰#73!0oë6K¸8Ìb».0}>pˆB}à€‹iÏª$÷°…¿·—ô…$xqK†8XG1Ic…¦ìs°<'ˆLöì™H)âf×8¯®m¥,ŽTØC²Sz¦7='ltµ…	°TÂ¿.neÐÊIˆCÒ}UÍåý6Â™1›=^Pãeò„VÉhk³¦)s”+ÎŠÆ1èu–qÈ÷07A;8S8³ÞVub>Yo£ƒÑÐãr{ rŒ`ìJ­5öW˜5#|dËAŠ£ÀèZVÌœ@¶»º–ÃÔ±e‡œ\£FC|…q)Ï×¬I¬KJD^‰›l`Úe¨Y9Êz1Á=fŠø´iÁtmˆþ¥h^QroÃZá °÷žÞye,ù@p¼·¬>Ë_¶ WrÂ=ÄßÆÄÖm7ö[›Øzl,På…N5wŠËSü‰Ëq¦üéƒ²&ù¤‘6Ù>C{­lyþíAk¡ƒ C‚NBKD ‡…Áý$A§Øäbž0€ßå}l¥fàžùC¿ÊŒ×[-J0’Ðg³²ê¶T‘L¼‚þ}¢R!jY
+ÌíÌÛöjNÑÐø$Íí½¹Ï
+æMi¦¼´n„ø¤ º£^e½>Y«²(ØSÙðXL°–ÀÙ‚(S¨ŒÝ!ú×^Òmž_&í–k“½* ‡žbÜ€u¤É£ª³Í'Þ*y;¶æ·Œî$¥ß+ßÉ²ò.»‡)Ë0%awZìxŽúeß{¤ÄJ—„@D¦Y3ÿüiítâÓ
+»dÍ/Fº(qÉùtVïhž×±Ñ¥ðÞ;¬èþ].§ÖÉmƒ Gö:÷½A?"Sx' ;õL£º\|Û ®Æ
+ÀBŒ
+ ;OŠ¯r™Þ&,	ØFvÃ
+IB¦âü¦,eå¹7XÜNÅ/Ù*¯Ý°]as›þaÅfþ¾äa$5Ê_<£ÃdZËî·˜µœ¹Ñ¢œ‘¸±	ìõeB«oÒz¢ØjÌÇ¹ŠØ‹G°.î|—À”®U˜15]ßÆw®= 0…5þ×BÙ vªÙ'¶>££Š:µ[¿þ¤£É/îßc((hQgß„†¥8 ,ôPi£6ôîÊS$â®:-ßHÓ™]XáƒrŠC¯*6,çO¬P«Zä ƒÎãÊá-NÉ—uOSÔhà³s)ÐŠCsKËÐýì^Hµ6Tz<²­XæÆìÞ§úÆd´Û¼xörêf1À×ëâ/tÉ8s´‘äÝù»dëˆ;_%î×õ-êþû5ÈÙ„šù'æÞænÍ¨%²­Zp«™M´ gl:¤‡·‹Ep4µ,C^IRÛ•uFWÉfì /“ZÎ*çÂp_;Ü9Z¢ú®òHx‘ÚI;+§''gƒw€ˆåŠ²›ïàLcë¶sžMÍÑÔ¯gµâ
+à³ÍTs±åO;J×*{ gi¸Sž1™¶~t5*
+…<zÊƒynêÌ!Ø®«•+72Ü6í‡šØ÷·s¦„ÉÑâSdì=FRÛµe¶-ºÚ8Ç$íñó1@(ÄÈ©67Td¦îXƒÐÔöATë­½ÇõõåMh‹ÓJó-¯ [ÙÞÏw£siÕîV´UT@é¡¢ùv¥u1¥4}Óiñµqê¯‰hð-”§’ËÕn°ÁŒåÔcdë‚U [1wTÎ˜ìÿÒ+Îml]‹ü¼
+¥AÊäÊŠÃg²úY²{\%M2Û×í¢$Iùà/jÚx€í/­ÙC¸go’sß?¸ÃM´±ËŽNàë2Í±Ë×:2ÏŠñçKî:o#‡ûTµ,wæ²þìýko˜é&ð–YÊx7«.%ÉŒ÷z_0ÓZÅ¢½àlÌÚƒ[Õ:¬n^·Ï—Ã‰›’_JBíC¼Ç®£–æõßðŽQÄÌùÌŽ‘=ÊÆ[ÿíu(E•=§[õßÖmØNË pÜ[cÔ×š"6 e–²?hC"9×r‘OÊxÎÖ^ {aìÛ`¯ÄUHß¨­8ó¶‹.7ò!—Ž“ n2”3ÔãšHê“‚òÚk "9–ßžê’å¢ÙÅ«*É9ðiÅ·`ÒìHšo° U0Yk'2Ëª ø‘Q•»E×ZZÏ#lû¤yLmTŸÞ†¢=—„‹‘Ð*f‡í`ZÀÊqôˆ‰žAœÔÓž`ÍÜÔïÈƒ Çð²!ùHÇ—,žµñßësºZ“1?&.
+[SÕ:è"x2Ú=[|7PÌm¾
+øõ×Íy·q iÑÝ(~¹4ÖYte'µÎg<Xà=03†Ê‰êmÊ‰ßÀ¡¢åž9¦úØáÌ1ÅÆhIq¤2ÝVt–3½œ"Æ»R×÷ºqõ`v6|†È¥Ö”°ÜÐ\¶¥};ÜÐo¸ÓíÌº!8cè0Á	ér²§#Ó¼B}Éã±:½÷& ƒj
+()CÖÛü˜×ý¾9Å~mX8#œXÞ=Ùf¯\ô”ìè\Lé×p!›”·"‰o„õKçÏº`ÆŽŽÍÈ¡¾µ¿ÊòÅ‚îÞ©Ø°¼J£ç<¹lû$íÆªhÞtÜöû¼µ— Ž¸U,À…ŽHZQHQÕõ-.º>uP²Hì÷ºÙmÂü¤7·af±6[Á<^mºÕOO,ï’±ÏÔËÎëQÏÊ;äŸ>ž•I¦(íïžå~­Ò Ë=À} ð
+œ×zùsZ(á%)ÛPüíÍ|å1ÑZGxóÙ~n¢%Ã¸•;7W=P,‘–9™+üÓ¨qùæ 5Q’….àtu¬Æ Ù5€Ñ¯‚\µÚ•PÇLÝé–¼r£W?²õ>ÀýnfSÚ£ê©g'æ:RF&x9×ûm‘/TŒŠ×\Ð	Šä&Üö¬Ž9Ú‹fm=ëž;˜™ðL2ÓO7|ñC-2ÊN®å‰Jgo¯tâCl…¸«jt[ßÐ7”®æ¼zV·ò•6–-°q«ºF1ê6Ä³îÉ
+YîEƒ•Èý…FÂÑ6¥9©ÄçÍ¹ü<("-DÚüu†cÅ¾ôQ°ï4áâ6òÀGqçŽ×èXæÍðþtcÙ¸¶vÈ×Žxpá4X?‘=úÞ<¯d/7.›cÉEå›o½†ZÐ‚ê¦®…ùÒŸ231[W£®x#Óê„ø›9óIR¿Äp ]ÐÀÇç-*IøBÔnÇ¤HDëTÒÃÇ*PT³FÕþ ë+
+±ªgüJ85tånfXX±££ýªþ|íniÛ;ðoÇ„JAÄfwB„Ow:9¼Ø{Í)*eDc3‰­n×üv‹O÷áÝ¯›!ÓÕH'WÍïu«Ø;T=vÉcãâY·åª¡ì'FCÜ4°¡ýLÔ|FÇ£X»]YŒäÖ‚«Þ¦Àîç÷QŽÄñ¾UœHsõ»#mîv2¶/w;Ym‰dr§‹ ØCo:c˜ï¼6[.4ut¥Íõ«V½›…Ð–[ë!E%¿Åm}£6BÜªÉõÛûh€…¤ÖíEFL«Š5—M¡QuþÏE¡³Rÿ_dÝž»
+endstream
+endobj
+21 0 obj
+<<
+/Type /Group
+/S /Transparency
+/I true
+>>
+endobj
+22 0 obj
+<<
+/G3 18 0 R
+>>
+endobj
+23 0 obj
+<<
+/F4 25 0 R
+/F5 26 0 R
+>>
+endobj
+24 0 obj
+<<
+/Type /Group
+/S /Transparency
+/I true
+>>
+endobj
+25 0 obj
+<<
+/Type /Font
+/Subtype /Type0
+/BaseFont /AAAAAA+CanvaSans-Bold
+/Encoding /Identity-H
+/DescendantFonts [27 0 R]
+/ToUnicode 28 0 R
+>>
+endobj
+26 0 obj
+<<
+/Type /Font
+/Subtype /Type0
+/BaseFont /BAAAAA+CanvaSans-Regular
+/Encoding /Identity-H
+/DescendantFonts [29 0 R]
+/ToUnicode 30 0 R
+>>
+endobj
+27 0 obj
+<<
+/Type /Font
+/FontDescriptor 31 0 R
+/BaseFont /AAAAAA+CanvaSans-Bold
+/Subtype /CIDFontType2
+/CIDToGIDMap /Identity
+/CIDSystemInfo 32 0 R
+/W [0 [715.82031 235.83984 695.80078]
+ 15 [700.19531]
+ 21 [763.18359 0 0 0 613.76953]
+ 35 [577.14844]
+ 44 [327.14844]
+57 [659.66797]
+ 65 [921.38672 782.71484]
+ 83 [652.34375 0 0 667.48047 0 0 0 613.28125]
+ 97 [591.79688]
+ 113 [677.73438]
+130 [567.87109]
+ 142 [645.01953 555.17578]
+ 149 [645.50781 0 0 0 585.44922]
+ 163 [388.67188 560.05859]
+ 169 [630.85938]
+172 184 290.03906 190 [309.57031]
+ 196 [931.64063 630.85938]
+ 203 [625.97656]
+ 214
+[645.01953 0 0 422.36328 0 0 0 496.58203]
+ 228 [418.45703]
+ 233 [623.04688]
+ 250 [518.06641 578.125]
+ 256 [480.46875]
+ 277
+[526.85547 557.12891 590.82031 622.07031 601.5625]
+ 419 421 275.87891 465 [666.99219]
+]
+/DW 0
+>>
+endobj
+28 0 obj
+<<
+/Length 420
+/Filter /FlateDecode
+>>
+stream
+xœ]“ËŽ£0E÷þ
+/»-l&‘1Ab1Ó£aúT2Hƒ²Èß·¨ëÎH³ éˆ2u\×Žl[·nZeôËÏCG«<Onôt›ï~ y¢Ëä„Žå8k ~×~‘mëîq[éÚºó,ŠBÊè7]¦Ûêò¥ç½ŠèÝä'w‘/¶{Qw_–Oº’[¥e)G:‹Èþè—Ÿý•dÄËÞÚ‘Ü:­·Ûý«øóXHÆÌ6Ã<Òméò½»(”Rª”EÓ4M)Èÿ}O–ÎÃßÞs¹.e¡T¬J¦˜)Õ ”0é”‚ö Œ)N@dA{¦$T˜2Tfè—Pª@èg`–¡_vð4ðÜÃÌ r~fU ff‡¨A–É@SÏÖ5þ™Ãº®A°>¦ ¸C%»hŽF©œûé
+“ˆ ì!Á·:¤b8Ä–ùÎî™uŠ²4¤Vc6ØÇáH†fì¦hA6ŒË„Ð`ÿ9ÏM#{BOtÐ‚ÈvÌ¶ëð<ÃÃÝ{r+ß>·Û‰=¯Õ2/ÛªíùN‘ág
+endstream
+endobj
+29 0 obj
+<<
+/Type /Font
+/FontDescriptor 33 0 R
+/BaseFont /BAAAAA+CanvaSans-Regular
+/Subtype /CIDFontType2
+/CIDToGIDMap /Identity
+/CIDSystemInfo 34 0 R
+/W [0 [715.82031 245.11719 670.89844]
+ 14 [687.01172 700.19531]
+ 21 [758.78906 0 0 0 603.02734]
+ 35 [565.91797 742.1875]
+ 41 [754.88281 0 0 300.29297]
+59 [565.91797]
+ 65 [903.80859 761.23047]
+ 72 [783.20313]
+ 83 [650.87891 0 0 661.13281 0 0 0 611.81641]
+ 97 [583.00781]
+102 [735.83984]
+ 113 [666.99219 932.12891]
+ 130 [557.12891]
+ 142 [642.57813 555.17578]
+ 149 [643.06641 0 0 0 574.21875]
+163 [383.78906 551.75781]
+ 169 [620.11719]
+ 172 184 267.08984 187 [500.97656 0 0 292.96875]
+ 196
+[917.96875 620.11719]
+ 203 [618.16406]
+ 214 [642.57813 0 643.06641 416.01563 0 0 0 498.04688]
+ 228 [410.15625]
+ 233 [611.81641]
+ 244
+[570.80078 785.15625]
+ 250 [501.95313 567.87109]
+ 256 [469.23828]
+ 276 [702.14844 532.22656 0 580.07813 0 590.82031 643.06641 493.16406 0 642.57813]
+ 419 [263.18359 265.13672 263.18359]
+ 426
+[516.11328]
+ 432 [386.23047 0 0 0 378.90625 0 0 0 430.17578 325.19531
+324.70703]
+ 457 [425.29297 243.16406]
+ 465 [663.08594]
+ 515 [844.23828]
+]
+/DW 0
+>>
+endobj
+30 0 obj
+<<
+/Length 516
+/Filter /FlateDecode
+>>
+stream
+xœ]”ËŽ£0E÷|…—Ý‹~€	!	‹yh˜þ NibCùûuÝÝÒ,BtìrÕ­‡›¾íÝ²³ø§_§Áîì²¸ÙÛûúð“eg{]\$$›—iDßé6nQlúvxÞw{ëÝeÊ’±ø—½.÷Ý?ÙK=¯gûÅ?ülýâ®ìåÝ¯Q<<¶í¯½Y·3U›í%ŠÍ·qû>Þ,‹éØ[?[·/ûóíÝ_¿Ÿ›e’X@Í´Îö¾“õ£»Ú¨äœóŠ•]×uUdÝüß~Âqì|™þŒžÌEÅJÎ%¯ˆ$Q"ˆD
+J@(%’rDª¢$uD©"J/Õ 	ªAŠHCYŠè:X"z:èÔ°, LÃ²5tjèl L× ¨ÖèB&ì!‡Z2äÐ¶ ¨>% h9!zFZµ†óŒâ	‘)‚EÊD*É>¥![/5j¦H™hA
+çZ²M±g LJ¼ÈŒ¨3¡’<hIi Âäõ1H_ƒ‡ŠñíFKe8%‰ÆDˆú#y<Ãb†Å–9|æð©á3'TEÃÒ€Løl‘rº€ié`ÙÁ2ÃñèÐç,GOÈR„k 8,ÂR¡³›PÆ<”
+µ9®áñ\|Þñéá½u;½)t¯½8ûùìlëvœ:~ÿ Ò£ž
+endstream
+endobj
+31 0 obj
+<<
+/Type /FontDescriptor
+/FontName /AAAAAA+CanvaSans-Bold
+/Flags 4
+/Ascent 1068.84766
+/Descent -292.96875
+/StemV 76.171875
+/CapHeight 713.86719
+/ItalicAngle 0
+/FontBBox [-371.58203 -265.13672 1212.40234 959.47266]
+/FontFile2 35 0 R
+>>
+endobj
+32 0 obj
+<<
+/Registry (Adobe)
+/Ordering (Identity)
+/Supplement 0
+>>
+endobj
+33 0 obj
+<<
+/Type /FontDescriptor
+/FontName /BAAAAA+CanvaSans-Regular
+/Flags 4
+/Ascent 1068.84766
+/Descent -292.96875
+/StemV 53.222656
+/CapHeight 713.86719
+/ItalicAngle 0
+/FontBBox [-297.85156 -236.81641 1185.05859 953.61328]
+/FontFile2 36 0 R
+>>
+endobj
+34 0 obj
+<<
+/Registry (Adobe)
+/Ordering (Identity)
+/Supplement 0
+>>
+endobj
+35 0 obj
+<<
+/Length 7893
+/Length1 14376
+/Filter /FlateDecode
+>>
+stream
+xœíz{|TÕµðZûì33y0Édæd’†39™IÈœ	!É$†™<€<HB€3“ÊKˆŠVbEkë«Z±jß{ Fjmµ×ÛÂ½Úök{[m©mµµ±¶Ú‡Ÿ…9óuŸ3	áUÛ_ï÷Ç÷ýîÙ¿d¯³÷Ú{=÷Z{ï3€ `…] @lÑâiÕ-ÛÀÛ  Ö¿.¾Ñöš-
+ àƒþ­CrÁÅõN ü Ü°jãàºûëo äÞ`•ã›7@. ¼ –ÁµÛW½«LO (¼võÊø€Ïßw F  nõê•ñœ…æ? `- ”®^7´í»õy¯ dÌ0Ï_»¡?^ºñ¢m â Â#ëâÛ6
+-9K àO  ¯¯[YtwÀ@«þÆÓÆ6¥Ž@5 :xÿÆM+7ÞüÈú£ d Ž¦R€ßƒkÁý –Ã- ð¤UA/ú“z–Ïuž,·$dœLšµ‡yËßÓ[|fåŽ_g÷æ4üÙb¶è=?}1÷#^Ÿ¸Ç´6iN¾qØü ˜¤‡
+âtòˆ b= ÷59ÕäN ’e)
+§Ÿp³,/;LS4Üh¹…DÆph§8Â52&Ù§>ÕFñ±©QmÞi/Â‹`FùŒ¦Lº€÷¦FMt 5ª©ð3ø¼/’½©ÏûR›ÆÞMµÂ4Ó|¡øo–h=ÿÞI î2üš,Ð¿1æÐ³ •Å*8ÌœEk¨b‘Ì43Ý0—ÔŸi²¨7d…^ÌIâ. U‘€œÐ‹LÞò5.mc¢÷vEXpo„¿4&ÊùûÐu%ÊxÓó–]€4¸·¿g¬ƒ?ÁÌÙ$@<&§H­G0µ›Ñ[‹&hlÝÊ ëÕ‚®mPø	÷g¼P	˜	ó @+t@'ôÀR¸6ÂØ‘Jé¶áXÓu¬°ŽÕÐK!kalK¥Roã¸~…W¤¾úeêƒÔŸtÊ®‰ž9á)‡òõ·
+¨† ‚Ka9ÄáØ·Âp<Ãcð$£ð*|ŽÁáÇðSø¼…“éÉÍ°œKJ3þ¶‡àÁ4Œà€ýi˜€ö¤aª¡'S(†º4,BLNÃ&˜Ìâ°¶BëÐfðC6ÀZ€¥°6ÁfX`=ÈP•PUP=a”<>Nwo„¡Y_³þ.¥±ú|ó†al„í°	ÖÀ ¬†!á1Na:ÈÐÛAÖñÖê¸«Óü6ÃØëa 6Áv¨æÁZXò„¹6ëo+a³.ëVX	P	 Sa*\zÁòô„òžQ°ð<¥ñœrÉËg•ïàŸ>­*½ìL—ŸO,ý”Rö©åÄùOž.¢=]V§<iê/ûôòòù‹9{B™9¡0¿{ºXÊÏ[>¯—7’ÑpF¹c¼œø´’éÈ\>^nú‡ËsY˜ÕŸuOÖGÿSÎ.Ù…Ù…Ù¾ÿKå% ñyøþ@üœkÿ©Gü"l>_»ÉG'¾Ó÷Î|¿ÐCïÿt<òàœýˆ-Œ¹ŽšÂÿü¼çÐ™qzqÙY:øÌºÐ8ú”ÿKt×BÑ¿2^çáfèù§hN…ôJè?o_Å™íô™óãý“ÁC¯†²sæË†c0é†]ÿŸ¤;uûyÛwÀÝçk7Á‰ôÎàƒücr@Z?c°?s>á“ìÏy_Üg·ÑS°ÿ¥{¡‡zÀN8wÿ3ÿÕ¹Ï¡UítTÓç¡ŠþªépÙ7ÿyþÿ{H ÖL¬ÿ_yÄ¥0Ÿ*3XiŠÊrë°vµ2ÓâåVëbåÑØ*yxI„OÜ84ö+}.·›A”AXi<áXÈÏPerl•ŸUq+n?Tyà°à fö°‹…Ä%<B˜‘pÏ6™e+Œ„ÃñF;·"„„c!æ^9ÙÍ[Y%M–	+¡Cv´‡c!…AgdeôP> U™àcR8Âé±üp8à’dör'£Þå‡ÊqR¸©¿‰™š"n&x¢Ý—DÜŠÛ5‘YggÄÍ‚Q—ÌfphF4*'ìø +ïŒ¸Óo2«âýUóåÎˆ¼JŽË,³3sÉLæ}™ªãP]Ì‹F£.F<,;ÜÏ ;Â •#»YvØÕÊŠ9TÜ?’ýãˆ}Ñè@<ÊÐ¦%ˆÊ,?¬„¢~&ªr“Ì¨'> 3s¸3ÂÌJˆY”ËíŽ2Œù™IW7|ò@ÂÜ’y'×e°Ïÿ3kêgb…[f–°<,3ô%ªD£Þ®H¬ÓïŽF”¨;*³àâCŸ‹ë%ÍŠŸ™U–öb˜Ù¢²%¤È”Pœ‘¾UûÆ˜¹ÂÏ2T™sk÷¡Ð'óX0å(±FÛLõP†ÂM¡
+÷¸ãd©g:R¶1úaF=1¹iX‰s£êÊ7“],8®0&x”x£AbÒ†³ÒÎ<ß «ªtxR6M·KqG+Ü~–£&ibñF?ËUÆd™å„ò	d–£„¢,—¿uGd–«ÛË¦Ê,WWŠ|„Bÿ°g¶pLŽÉÌ¦„?ËS[{"	:Ð-e“V*ÛüÌ®¶vEZ.w´”Ùõv‡š€¼ð’H"//Ì0b6_rŒxB‰þ/—xBó™	žÎH‚«QOhxXæds+Ü
+Ãøì2úùâÑ[¢,'ÜÂrÃ-1FÎ4ÖL˜ °+ÃæBDÝZ’
+	 M=–§„ä&fUBl’Âh,$3‡’cãÏ ØÀ¡PˆkÂŽñ¾„Ãâc7û\%Q?ËW ùüÌ©&×j‚ðºPM¼.R”×.5!òz²š0ñú"5aæu±š°ðzŠšÈàµOUÆÁL±Öžˆ"W2\Á—Ÿ©:óÇ;¯4:ý:½ã›ŒNY–ã»À\ÖgY¹ ås«	}~V¢&×Šš ¼.U¯=j‚òÚ«&D^—©	¯ËÕ„™×SÕ„…×j"ƒ×•ªÜ {î4UŽ±‚˜VÆÂºm1Æ*¹óV©lšM«ð³éª,·È0«Ÿ¡ðÿw1\\úê1['¬¦&îzlzEBD©)RÕ¥¬™ žáÔªr@ç< B§é\š}çå…·CþWõÌÕ8G™‘¨E‰ËZ§ÊrËøgŽÏð³zµÒÙàg3>•a¸†Ÿ]¬&ä{äJ¹…ÇF<†‡[”%.Gú\<ü*¡C3%G…ŸÍTä3§bÔÃ¨GGKdCˆe…}+‡+Ynžág³ÎD“+ù˜I	aË,ÆƒK°+r˜Ê¢ì:L½bQ4ÄCnfXVôJsŒ™Âg¯Û{Fz¢áØ€ÂÄp| 3Âh8îbb8ÆCÞÙcâŠ,3êUšã3\
+Ë7óÔ•Ö©ÄäóQŒàj
+Ç¸1DOœ‰çÌÊ¨—3ááLžØ@:¤ž¦õ³†1]È²ÌDoZJÃ?›=ÞÅ2õþf¥…åVœ3®B.Œ¡i=‘J¹Aqë‰7Ý(s¾Ò¦`&=&nb#žÏÛÓÖR¸ËÏÀIxÌ\1¾Ó9[ä1UE®äZlfÎp¤ÓÕÈÑÊD:|~6ïŒÞnWç½¡óŽý{#Â*›éû{U6Ë7,ËÜÇ†g\•™Â•¬ÊçgMºÈÜ?½†æã,[	¢sUä¹R™‘ž¿YMdROhlÈ?éÒ-ÿ]^Ìeâq¬A™árOðw4Íg‹š€™¾1­ÌW0ËçVÒzIK3®‚*ÉXö‡€¯p{%««ð³…hoU€;«¯ð³6•]\ágí\‹MŠ\)7+ñ1mu¨Ü¡Y»ÏÏ©‡ š}~Ö©ä@—zõ–nõê-‹9N‹ÏÏz8–p,å8X¦æ×ø>?‹¨ü“‡¢êa4Ú–«‡Ñh»„ã!‡.åx:´‚ãéÐeO‡z9Í&ŸŸÅ8MÄ9Môqšèç8ó}~6Àq8°’ãp`ÇáÀ ÎW£ÏÏVë|qhÎ‡.×ùâÐ:_Z«óÅ¡u:_Z¯óÅ¡jÆ¸QcAŸŸ]i€ó|~¶‰+]ùül³šÀ4Îrœ-:¦q¶ª	˜=>ëUú›>b›òÛ£ïP˜F¸Ú 9ÂNä×¨	˜3>ßµú›Ž~rô]ÈÑ¯W˜F¸Á 9Âg#Ü¨&`îø|»õ7}rô›£ïU˜FØg€aØ 9ÂÍê¡,}‹ËL®C”MÅírG£!³¬dBiç¶±díý+Û/ èÅÀåAð …AþŽ,B —£-¢”š©9Ï–+š
+}SÑæmnýñ©áãS·“_‰#[NÖêŸTù-Žxµ8fÈ_°( P4¡(
+½ žv‚ ^è°X,Y–¬<›Í–k¶¸|SQpntg¡[¯ÖÞXŸ|c½ö#ü7{o»´gÄíõäKd lNŠ—‹Ç`2ƒ³3I!
+”´Jî**\Ëù€¯AŒsT± &ƒËVZb÷rÂ´”jóJkª©Ó\V‰J‰É–›_#Ûkœ&ª%Úñ§ŸÆÚï|Ëæ~¿pÚ—¯9~|/
+þ AûÙï¤ƒØõñÇØuð+]›ú?Ôþªü¥o¼„ß±ŠŠ#`¨Á© ØKÑÓ.¢¡X®†Ì€\k†-Ó0—š,NŸm¹À•,T×Ùr½>´Ñ*¼JÛ§Ý—üˆXm¿øùÏñ–8¢Ý¦Ý¡Ý©Ý*ŽœœýkDÄ_ŸªäTé=âdÁ´ 
+Ô„"Pqô!žvþA³½È‘Y6þpE Í-¹Óx‚<Ê#K.%=ämãGâÈGÚãï§ç_!Ž@LzHùÅZ¯ˆ”z¸¦½Ÿ:2øÌ&K‘ÇæµÑÉH8ù¢v‚OxÍï“OóOÞú¬xB÷C{0¸ŽíØr‰¥@w8<¡@÷8¶Ø"Ž€Áj3"Xb
+ThãÞ& äNæi7‰dŒ+XmŽ´¤56·­ÝRJnTlGÑ-ão°<ù.éÖ¾–LÉâHò	²¤09˜”
+ÉUÉ}iš¦ÄÈoPÉÉ$±MÐ­©¯‘a;—9×d™l0]ƒ\ê2TÐŒ¯iãÜ$áF¼Rû P{úCíéBqääÐš¿.þžª¾CÓÒÝ¨[°8èÊ	 ¶’`¬›Ý–K-E…z›ÛæF3þPû¶’Ö"Ì×þ+ùùBqäT7ÿëBájø"}[l°CUÐoâ?u@RÒËÝÑÓnø„u@^î$»ÕÙeóš->(FÉaE…‹âªµ>´	·Ø´éÄ—´÷µ$àýðÃÄ‘Í¯ïÛ÷Ÿ›“'Ä‘dç;ïjH¯q$˜ë2,„Pl3#‚”‚(êëÀÓnˆNß™à*ÌŸìœH¥En‹¥Û«:_r˜ÌR1:ín¡’øÐ†ÕZÅm;JZùë›ö4-ñÞ®ýèÖüú%÷¢ù{ßÓ>G¾{d÷ã~©xëÖ†Ï†¸“„æW_Ó¶ Â¬Ô(½G<~?ŠH¨Àoñ‘^ËµB|\9ã‡Ô»¿Ä¡ÇJ,«¯)Æšêº@m%NÃJÔÎÁšê|§YÑã‰äÈŸ‚iâ~wÅÂÐ±½C[½‘Ö¾õ¿ûÊc.¾µpÎƒWí\vÅË?xyëOI­;|³o¨oimsužÏÿÝGw¾°:zé«óæõ,lêv–ûôÔ¾cù·ú=ÚºƒÅÜç…^Š<ÈŽ¯p3˜m6›h)4V¡Í _Ð–k?×–‹#<9›¾òGîÝE b·>+X0Á­Ó«Ð6æp¨»´°R{HËÃì/ÄËÐ'Žœ<JC@ '5J·Ð˜
+õp¼•åuF‚¹vâ/&–É„
+B›ë¬&“Ð5PÝ€ü·ÿ†¢«½²Ýb"‚@ãf‘Pê¥®VæíŒÕsá4Z»M¦	c‚S/€cÈbÜlX6:** *ê+ê`*”{J•<†acnÓú9$PëUJLf¥L·°dsÔT×OA+*%ÞihRæàl,³¢ÙŠ’#¿ïëéaûûK.½ô‘ÙŽ¡žn}óÕy…V‡³{zÿ†©ë§G6Û»Ú–/êi•:îº¼o÷g®·Ê˜Ñ~fÅêçŸÐÜ3è7rìm]äÉ×¯ß¼‘:\“r„[òÕu 5J_3e‚¦ÀÚ`¦)!"ike…‘àE€XÖ>æÄ•í\Jˆ›#R¹¸ÂÏèçÆÖ‘„¸	A:¢A‡Ãà˜â(.* ;ä•Úì|AÒ2³îLN]y’ƒpÑÝpÁIÕ ¤¢$]|ïÚ=ÿ¾qèøÞ]»vlÙ·o‹t?ÝmÊL¾Bµ]«¥Ž¾ ¥®}èég:øøãBj”.¢0úƒY<¯ðÓfxÈE€D ¸i,¯§ÉÊ-]lô»ÎN2riIž—ç%êå©¿®Fž°Rkªëæ¢“¯Ô_þexøO_Â}G¥’u+¶íÙ{õòk\Ò·*~ù’´É³#Hv'÷v´=òäãÆ/!k?› ¢ó³) s‹d!…\$çZ$ÍW6á!ÄK&ZdŒ{BÎµˆ$H²4ÅU°Û^Ý"iQªózF”Yñ“àýßÞ´åõ½ƒwÕJ(i£Rå›^ß»wËŽë¯ß!]‡øÂ‹ˆ×µ´Š¤æ“¿ÜJ;–>úøãzæé‡ -Õ
+: …0ægq»`žýq—M Ä<˜ë‹ª’!:¿EEESŠ¦”y•¼’\‹e²Ýz¤¬¯qêkfŒiÉaöp˜i(9+û³Û{·–JGê~2òÄ'7íÿè®ß~bÒ’tÝšïyð½Û>Ó2ëÐm7 ~í$×ýï?,«zôÚÍ‚@è2M"ži²Q VDÇtA÷o»È£¨oÁÊÛÍh2yM<@A‘M*õØlœ½›¨ññÛ™ƒiå9ùæå÷Ýg‹}uçsËçIsâ­­æœ¥}Kz«yöš;:æ§ê‚¹.ÿä·N}–ÿr­LSi/}j`.,‚þ`ì¢É’@!;‹ h‰‰m…f HD\s†ÍM½`2yÛ3Ñlâ„*¡#¬­.
+v,l¬[;gæ¨êJ_Y‰#/Ë’ïƒÒ@m]}€*ã¿.‚áËf)_O>eÞ±lDmü=¯î´èð4,÷ŸvjÃêÓŸŠ._ùÊÞáî‹ôZÆÂŽ«^ÙSQžëõÍ¨û×¯ûÓ7/_ÞÙ‰tÝ|}hþO²ìÍöìÖÔn]¶Á.•,®ß])ÕÜuÅúGWT-ŒOš¾èŠŠüîÏ¯zð2$Se¥Œddio\ñhÍ¾lÙ²+–EVœz±3X;d’†@3ßË  ×êÎ¬P@l€2¾¬1ˆ•í"5 ØÁ®ä•ê;Îštp’Ñm3d´@IªàJ\§.ïÚkÊL>K»"Z_r&yèÊU÷>œü÷užûÿ—© &»vî-ºaüÜ0åí"êJ«Àj³Úrùï%³õ]{ž7P[WSÎó‚ÍmûÙe—µVwø|ÕÃ(Ñï_2¿å’ŠÓ¦-¬8é§‹N& HêvMMSsÁìàL!‡Gñ6q]A(çÄiŸ	)­¢q—µÈ™ïÈÓÉ›Ï!es1¿¦:`sÛ&å4#Úá…%öòº(zr"GŸDåŸ˜ì·ÑGNö}ãU@¸;5J.1e‚<Á’,$ãzG$}¢cS=©ÄN->êÕI%C|	¥ž—µÐÙV)}ùaú““ÓWZè²­†MMïÒ(Ø³Àtptù‰7!po†Å$¤³øà­ã|ƒRyF4h€(Qò”¼’¼R[¦¥˜»dä(gÍDo8Ã+2¥ºÏ]yÍÝŠTóåm¸Lmëù•6ÚÞsÅ6ºè4ÚÓßÛß«Ý,"¯Ä—j¯'Ÿãõ­÷%cÞIÀmÏ
+(ŒKbA€8"çxÌ?]A§.Á¹žk¤%î¼veÌy%§mg°9øë—k£‘øU»é¢ÅÞx-YCžXÿâWÏåQú: 9P Ÿ7Çs ÷YŒsOV±#7 · ×)Ù!¬^î¹§s‡‘ÉK9QÙ–ëÆ¾é¦??øàŸ÷îýóƒˆ7^£¥¥Ýˆ#<ùíÖ´‘-µ{»žyH{Z{†ïH´yô5:0–ÿ¤`?#ÿñ0g(ÆÈ}@ˆÚÎs[… ç?]E”¦Ut.ÎÙùÏá-µñüg·´!C‰·Ìlƒ	ñ¯þé¯ßýÚ†-oì¼³VÂ-»víÚ»wH›g²ÞF{–ðýÈ‹)¸®iM'w<øß•<vÐ°³°ŒF!³2B Â…šÞ	æéš6„¢Fxpó!íÄº$ãÑ`6 äAž§Tß“;¨3ˆí N’ÊoXqÙôi’«ºth]ô0½t©ü{š•ùÐW“§øn½:5*<GÀÇO/…úéEÄž^*Ï>½ø ¢Ä®žçôâ=÷ðrÆÙåó/ì–¿(Õßéêžºýá»Ö¼tÝ¯ÖÁQ¹¹åáÙí{Þ»úÕ›¤ÀŠ†G.œYWqq®Röåƒww.ÿ@mÕ*_­¸ôÀž5,wjT˜'ö€“ïóAÄ¶IÙ„,leÙ‘`!÷UÒËãLy»ÙDxX  •oZe3šPD“¸k"œF‰s À	NÅf·Ù}Óal6<¹<úUßèÕ“Oæû÷.=üüÁƒ(áÅÚkóÖ£ù?<¯<O²ßú‘_;õ–fén-ç:ß¯ïÚžÍÕQz­Ýð|ËÓ'R’6¿3Ý*^ÞEûÎØ‚òm›]±[P=pòmg`|ß†s(-»dó.”´¿H{®’Ž%o&ç¯\q×ƒdÞÉÄƒbï
+Î“€æÑE0‰ßÝe"Û2ˆ8( ávÆ.ÏfËKßJd Û^cwg [P°^{gi?Äò—œ/ãíVk?~ÃIˆ]»¯Hþ.ù*~žSÊ×Tº.‚|~ã’E	wlÊÌáoñz—A_é’VÑýò’ÍæÐwÚyÞ²¹È½lÖgH´å©Í¥j^áÂ²ptN6K0¯ ³°Hk
+\÷ÔvMÍÏû¹iR®Ò5ŸnM"I\»ÿ©@þ›0á~Ú	Yü&ÆBˆ¾)à® 'hzÓÇV»Íž>¶°ÌpKèt÷Ÿºä›´!œü­™8ß!;¤·ÞIî‘¸”í Ô¬ß+Mz-fA cjãÎRˆ¥qú6©ÀXÁ·Ÿøuõ|1·cÜÙú¹¼óœõ{a¿©´"ûãšþ“ÿ^_· ´H<
+çÜ–Kxîã÷q<Døx°ÐoH½B‡ÍåõqÎëkçà\;uæ ~ê4VcZQrKî–À¶õ¯tFýk×®~0`?ÐqòðÃ?½bÙ·=Õ1‡|áÔ¬¡íì[tËÅ=—ÎŠÆû—Š‡†nYûõí«Ÿ¼½gûŒeõBUj”^&„ƒA
+´‰à)%ü$E éØ>pìÌìãf>+œxKÝ¥éËÔ²zçX4ñaÀ NónÜâäë»O\£½ïyÓéÙ·cëÎ«¯zëå¾¡u±¾»*w·ôè»õ]šúí“Òk#«èöë×®»ï’å—\ÚA«¯{ùé5wÔIQíÃ½ßÙÀ3×ë7ÅÈ„žù¬ü»¢€­"
+\=vùé…¾NßÑÐm«‘Óm+ÞÖF“«ÈlÜôöÛÉí¸Æ‰sÞn=uå{šDê(·áe©QºA®¯|D‘«‰œ^	pzCŸ¾ïæ¿:Žóó†ªŸ7JÀ]j³å•zyd:C_üb¡Ìî–Ü‚ó´Ü£¥ÊÞtÊ×mØ´óêË»Ö{~_,¬JÞb•jö\óõUW¿ÿ¨tä+qï»áú]767Ù„–?j7ÓpÓ†7ïÿò;ÛaMêc<ŽÍ`…B=-aœß&·CV˜ä,N_þXÜçDMÊ;]>_W ®ËïÊðµUUµ©¾¶ª½J³ÑåP‚ ™ÿ‘@<"8XÀÇO?óS£â,ñLƒYÐKƒ‹gå›4Í™]Zì	zÓ7µ&bB²(á—õ»ÀdJ_Ög˜	!BŸ…_ÞªBGC@CSCc]-LƒÊ<oédæØLÝ\<ƒóÄ9(«É5ÇÌôÕL™bšxØqæÕóÕã(Æ|îƒëoû	ÍŒ=wí¶'–ßñ%‚Ö;þv{¡'_*ÊÍQìÍ¾ª¥ï^Ú3öœÖòÀÚ×gÖ‡w.–Ö~{Ïm/Í–ºöu¯¼oYçþ×i´{koZR£?êÈ¥"ýö$kUõåÂû½-sÂóçV-Y¬òàýÞÁæùëfüä+¦@
+endstream
+endobj
+36 0 obj
+<<
+/Length 9763
+/Length1 17328
+/Filter /FlateDecode
+>>
+stream
+xœí{xE¶ð9ÕÕ=“ÉLf:!$=éÌ2 y!3áÂ{ÔÌ„å@ˆ<UDŒ
+** ˆ€Kh@5îÕ]WÜU¯®¢+ë^×½»{q÷ºþ+÷¿@:ÿV÷LH$¸îýî÷ÿ÷·Ï7S§«NU:çÔ©SU3€ [€ƒÐôYÃ&V7<€÷@¨~ixÅüÌl Î€ñõ·®–Rç»ð+ ¸cÑŠ¦¥JìïX¿H›Â«V € ¾ sÓ’ÖEçþ UHf ù™æÆpƒçÞ…`  Jš›ÃÉÏšó° ²›—®^7ò«¬2€¸ß ˜-K–×‡?v¾[À @ã—†×­àZ“çÀ_@Z^Ú8ä“Òû è4 Ü¾bùªÕÝ§¡  í¬|EKãŠ{ŸZö
+ Y g»»!€PØ&h (0v À±$8ô§ûÖV?˜wt=÷n×-·žåô~ÕsÜYnzâÁºäòoÌ&³^rþeË×,ýìQaI×Í·Þt L@¢U9~0Þ< _Hß€G”¼d Ià9ŽGŠœÁÇÕÇ?Q’ÀÜ&djvØjÞA1ZËw0‰ÄFöwŸø³¬n÷müUŽÂQØ»Y‹B<ÀJ»/ñ´¡û‚¦°2ØÉöî;Éþî–Ø»PÄ&sÓDÕixsf ‚¸3¨â‹f0CýŠ˜|/ ägPÈe¸7~-¤²Y4ÑøhÆ8RJ<Â`^ÏHð½œ ø-@!!7É¾—Á–ó"me$·Ï¨ÞíöÞPÊÞO›ÁÈ€Ê #’Ã²^2o¤Þíõ³cìñÆ%ÅÄ%¤ñ4)÷4vß¥Ò•'ù*+ue3­€8]Úv p ƒ8H	²`Œ„B(…Ñ0¦@-Ìƒ:¸­»[×I¸@B(†Q0ÆÃ4˜	uîîîþ|Z×Æð Þ5¾`æ‚¤§nýS 0€pø¾…/âKø$>í¨¢E‚‡@$ƒé C6ÆÀxðÁd˜sa>„a¬„¸vÂ}ð<
+íð$<Çà4ü^×á8Â9øÎÃðGø+|—àrÔM0ŸIÆýmŽ®†—¢8‚žŠâŒƒG¢8eŠâ²¡<Šó0²¢¸ YÌ¸!ËàVÃ,[y0¡	ÖÀCÌ…FhU°–Ã2  òaŒ€‚^u¥žÚÒ·j_¥~˜H:ö÷zíûÖ_O~X+ Z`14A3¬	žÕùc½	B+H:Ý¶9:‚‰°ÖÀ2h€h…|`<,% õjk•þÖ«ôÑß
+Ð ù 0†ÁüëÀ	4õ‚IQXÛ"i=à×!øÐÚŽ‘®çè‚:1€è#z`a¿°•¾ôÝÀ¯¾|"(½à(üáZ0yMŒÙ©ÃìëÀã:|Â .¡¬ˆ{±tõñ‹âÅ¿›`ÂÚ>ðR±_çõ@[âÏ{àÒ÷ƒ“´hpnÀ¹¤ü¤‡’N%Jò?Ðã’›’[{àÃ^ð',¦(d[f[¶|'üÀÒÞ¬Åÿà þ%ø/ð7Áèï¹öë¿Îó{aweB
+œïýNßïû~½‡Þçù¯®mSˆ¿ZŸ4}¿¶®×~ù¦1p^Hë¿L¨ìŒý=|ñÕ6ø©ß’Áï áº|’kÚú-¼÷½ûãLk`ú÷¥ï—‡5°ô¡ç³¡“®„Ö~Ë\}óé#ýÓ}ûáR „Þþkx»1œÈðØ?Â'‘»wô´Czµ€3ýÑ›ÐÙ»¿>||ýýÆQù@TÜì¾íqW êzõ¸É×î)èïàø÷í—î‚a2Lº&ŸB½œ×ô÷Úõyù¯<üØC}Ð¬÷ù¤a“ô%XÅ»`÷µaç|6ÜñßÙçÿ<ÿ<Ä»I&Œcé·Ë¨³;åÒ ½Ï»Ù°½ž÷• d/'Â¬ÿ*_\Ä¯áàõÊùšÌwþ¿ú¯ÁlI…9	AIª:I3ªTaÖü€ZäP‡C‹¤¶9•¸ÂÆ¦¼^^èp:Uªà—+O ‚?äËSQQ¥Ð¢<•(²Svæ©œ"5œäì"øüªÍ/…B¾±û}çW‰ö:IM”Uâ÷‡TZ»î!Äò©ÎÆÁN–{"IDß`I%~ÙwÂ†6È'«PhžHE¢wH•ó¨¢?ÀúSSýþ(CjÔÎZ•ºçŸŠüê'¨Â„€Så\Á™NÙéhHjmmÀ©zƒI-cXY0(Eêpƒ:´6àŒ¾IêV>‚QvÖ¤ER[[XRãk!‡¤J¬,ža%+	9BÁ`Ð¡—šè¯Waf@…*FìTýŽ*5ƒaUáÓ¨g§yX6„ƒ*z‚Áè‚Rƒšê—}Á<•W¤	’J]áI5ùkªIö©fÙçp:ƒ*†òTA·Êy¤†ˆi¡Ob…l¸ƒ}ö­ÒÐ„z•ÏuJªÙ/µIm*z"#x—JÝ3¡ZGxf0 AIõÎ
+¨èq0¹DYÉSMŠç÷œ b¨Ù¬¨q²O–T}a•,\¤b½Š!Õ”›§Æ)ã6É_šÂB‰µ zCAFªÔ¹WNÄ%‚/×Ùc8	J_CJ4ZA¬‚_¥®4¡M3¥êÂSˆ*9ToÀTÎ%‡+.\§ºš]`•½ýUJRôÜ„Ú€Ó!;ƒ¹Î<5Y‰2AmWæ©EÅ$©Éþ©¬IM–}AÕÂÞf$Õ¢ëËªHªEŠtšB}›V­þÔ’T«ì“óÔ¥jv B*ƒÙê€Fy]žjSªfªf™g0[µéùv%)þ9HJŠ_Å°OµzØ”S‰ËIf_âò©˜*K*çªD˜øTêòµµI¬[K®SV1ÃF9«B\zNPMöOR-þI!•ôUÖuT°É•*úU¨8ˆº¶D"@&Ì¨)²Oš &É>u€¬ÒORí²O
+©>5p ‚làóù˜$ìþ+‹ØÍõ^#+˜§¦*=yjšA–T"„¥éJ„cé %BYêP"<K+¥C”ˆ‰¥JÄÌÒL%ÇR"Ç¡
+¡ªÙYÊWñF6mòT¥WajOáJ£0¯W¡»§°Å(”P“=×0ëÆXÙ@{Ï©D@òä©YJY*+ÂÒl%Â±Ô¥D(KÝJ„giŽX:T‰˜X:L‰˜Yš«DâXš¯HåºåW¤:0$ùeC~]·Ró™ñŽPÔáuxnž:R‘¤IÒuÔ*‡Ëdæá¿“ÂÁF_Óu$I˜ÀLO™áQœÔGYØK<×£)R¤bób¢4®íSEO¿¼°|H}^_¹*+ä²HŠl¬%ŠT.Mºÿ*øÃeyj©’ŸVž§–ý=Rýõeyê(%B Õ%åK“˜oP‰kJ[Û$y’–ÌýÊ¾eˆ¢=7O­¨ª¦É>•ºTêÒÉ"‰àSüžÆ¶|Y’ÊÛÊòÔ1}É¤|£=U}1jI1çâ8I%^rœ¤n~PÐÇ\n¼_j“õòÄ*ø¿=oCÌíËõ‡d•÷‡j*õ‡*ï1—÷í:aY’Tê–'†Ë²ïŸÈ–®x¿ÞKHê¯Ùp®‚?Ä”Á»Â*M«*u3&\Œ	ÎjˆºÔ«}óÔò˜,$IRywTryYž:¶§H×Ë'Ê“X§L‹="dƒ1$­Âì@¾T.;õ…7š)1¾¢ªP—Ê»¦ôb%ögíQmÉÌäÇõâÄSWˆE:ßrLÅ^E–ò™'ªiþ@­cf0 •ó##ÐîÉSÇ÷)é¨íSêë·îwÕð+êhÏwuX©¨c<m’TÎl¬­ìú¤ªàÏWGxòÔ	ú™}ºÉ‡ÕDÙg¨,•KùrY´ý‰J$žº|±*ÿ IOúï²b6&æÇÊå2‡³—½8ƒQ>')í‰Ie²1§•Kt4="˜¢¨ Óþ°nËWKróÔ©×É¯R"€v›Zš›§NSÔQ¹yj5“âYÊ—&¶Éá˜´jfÐjµ'O®œ ˜èÉSk•€™¡œ@=g¦rõœYŒf’'OÍh2‡Ñ0d.£aÈ<å$»
+ñä©å$‹¡<yjP9‰FÞ|å$y2ìF§c72:»‰ÑéXës‚'O±>f}2d!ë“!õŒf²'Om`4id4YÄhÒ¤óUéÉS›u¾¶Xç‹a7ë|1ì/†-ÑùbØR/†-ÓùbØr%å=
+\¡¿©^OžºÒ@Ç{òÔ&týÍçÉSW)ŒÒ¬6PF³F§Á(Í­JÆö´ºVÓk¬3PV£Õ@ùmJ£ë”l0PF°Q‰@EO{›ô7|³2ò-ÊÈoW"%¸Ã@ÁÊ¶*×ÓÞ]ú›N¾Í@ùÝÊÈ·+ŒÜc Œ Í@Á½Ê‰=ÄUÇ	J¸	Ùépƒ>jnT¹ìÚu±Å:ô[ÌÏèÇ|p`‚¡^°Kf‚\»à$ó€¨cdÓ)¥&jJ±Zx!Ý3­NÞê´Ò¯Äqÿqe7ù‚ïXs¹H¿²f'Î|6ß&H w(°[qŠMò<Wçª&Èn.kÌfs‚9!ÅjµZLf‡Ç)sNNÆBçäøìÓwwíÚþ<j¾ë2Iº„»´å|G¤k0ù8vË'ð`t Ò;>>Žð§™ O	ßÇØWµ)Å:ÝXã”bÈ2HrHS­é)é`dgœ9ÍShud hL¢žÈ\AIq‘[vZQ²Z†¡õ<É½ûL]Sh÷Ãÿ~¡ uÛí›´6Ü‡eÚ›Z#ß1÷à²º½1û•ûßþ”«Ý¼|ÍmhWÂA]oÂîî|2ÁëH#GÉ4@B	Ò-@9B¹MLÖa ðTÇña&/…¯€LÈHqgÙÜLH4›¥dÐ4“œr–@D{JjaAIiaš@eÒ¬}pä*?GKù²ôòÎ=mnÚôaÛÁ·F¦¯*Ò~ÿ±¨â¬?ý	g©ûöOÙ¸x½öÍ»ïj×ß÷ø¨¿D—ì¾âAÅ;8ë("ºªy4L).1Àž’ &ŠqnÁœæš"Ú	•V'WP’R\D˜ì¸qÜsÏi¯ýZËÁ­§¾Ú°á«SÚ|ÇAí¥‹µ—ò—>mAòË[./dýÓ¾`¸W* TW'©B\Õì¼te@$XÙÃƒV§èŒ~ðòÇ+·pwuå;I¤ëüN¾c§–¶3Ú~ßq0Ìëd—æ¤‰DÕñH©‹IÞÍ±¦ã Žµ,˜y0Ú®l¥e]3ÈÍ]{Žñ;»¾¼¯k=ßÕî4þ,dÁo<Ón†®Ý*5½6àÍd¦Éo(ÇÓ¦>ZÂf·Pãðz¾ƒRÜŒÜ6£É¤˜j‚^ös›,pZ­69ËæŽ3¹Æ2$«%¥° d,:‹V¹8'	e2EûýgQyýŸ1©lEú¨?¨e~ýÉ›?ÕBdÒAqô;;ÅgpæÅ‹8ó™‡÷øZê»Žh?Ó>ïxýö¶+ß¼Î¯\jÈWtýäx³™vò¤‰"›jö¯—B«leÒ+´ÒÛí2;Æ5’—¦’÷»òøŽ®ã`´‹÷è^Èæµ ³7ÃÒ¬bèqÊÖB¼çØ1öãC‡Søà!Ó;˜Ã˜Y„zÌ‚Þj¥æQ›À{Hç•ùŽKçvêú: ÜÈw@2¸½rr<!ˆÓ8ÝÆuoÇS¢wmc#°æÁF÷…ÈÆ‘ƒ2špÃÁnü‘ˆ?ºØž®ÕÕ¦§ó—sé‡—¦ÒgéåYô9•Ô(]R^GO qÑ{áïgµY-Ô<Èh½”I	Mx×3ï“Ÿ¥?ý|W:k³Òà¥©ô(¢[Ù	þ,$Cº>3{ŒƒGŽÃ0›¤
+ÖX, –tËÀT;$C’>3¯Ú…1CKR¬Â¬ÃI´sGŽàÐW^Á¡GŽhç^ùâ¯ýBŠçÄ'qÆåË8ãÉ'µã—/kÇŸ<ˆC°‹pH×q¦/ÝOÐ7ùHŒðæ	ì‡IÈAPJêxC'º:’ ¤XØ’l	V·É<ÐÌÃ&¡ÌŒÂÉî•Û|nåÊsk‡Ž‘GjïhOñK~¶}û›K»^ç;ºÒ1=]Gc}ÿŽï€TÈ„QÞ’ø8B(óýRÒ<õýGt¦dNË˜	©šípšÍé}~šMæò	sö1¯žØx³aûý“æ»ïŽìTÙ\«uaý=Û¶Ý£=Æw„#­Û#Š8xÝZm>¾:}þÐ®\Öæ;îØÜ¥1mè¾@×ðgAaþ>9Ê!™ÊÁ ¤€›˜¬Â@ˆ‡‰ª·¿WÀ“eËsÚuŸ9¥…©NÆW>Ç|,.ªÀÂ‚Ô˜ûí©™(~ó«ÝÙ7¥oÇÁ‡ß¶øè«/¬8·çðo+g§;¶ú‘}-wÿå«Ë??,VÝ6¥åwmë'7L”›ÿ³½K†n¼qeõä[›ë×H¹ïÚð*›ë%ìþP_ÇÞ¶dsuÙòÝ3ÑL`²Z­¼9]÷‘²ÕYL×h%Gµ¾c÷¥OùìÝ€ð^÷Þ¦¯ÕÑVôú\˜5¥è®ÖÉ)²µB!­öÔB‰¥pâï´/¾ø2ÞzTûRû_"Z1‘ûá•Ù¸…;ve¦öWíß™¼ÇðuNÞ½¦rÔ‡XcõiÌþ\ãOáséøÌó|Çe'ýŒµ1ÀäÖ½BŽ7L&¬ã™ù¸ª©¾ð	kKwfsFO{:È(“Íÿ¢EŽ -'ÄÉéh?¬ø\{Gä;.O¢/²Ï¥©t³à¥ÝèÚ Ã`¼]ÅŽ=½–DÈwá8ÌDÊqÓßÊ¸iAƒÔ	È~%Åmañ3 üj³@8Ž†M<¡ÔMkUª»6àU®%„«dÕf„^u¼Ã®C1b>l2l4ôÚssrGå–Á0êÊ–S”8f­nf¥„M¢,Á$çè¶*Zí…¥™˜„r–{8K*ÈXÌIBSí©…˜}jÆ‘{Ömô4µÜò¨×^;ñ\Û?½X3h`’-eLæ‚ˆÃoÝr÷d›ëæºÐÊ-â‘ïž“f/¨^U;kæÊàâ£wº!Ž®LP[CæÍ½cÎÞÆÐArÒ€’YcÃLæÝèQ!lÍfŽð£kô@Ì©ŽMÇüj6Jœ±8˜Àû”3³Ò‰¸°`XqÐk·Ûìö!éi`ƒÙjgN†ºsL"[ùÒJ
+R™ÿäl«.6n²ð…b±½]ÜôÕö·W®}÷n”Øwúô>±®†>(Äw=N_Ù¤u¿rFëÞ¼œÿÅûç>zŸÙjk÷šO¾g<™ÿñ¤›­%WJŠö4âIæR~ÿ‡mÛþ°ûø;ùËíy;–/Ú;gî£‹V=ìoñœN¼¹ç_@î®­ËjÌ	uÞÛöj¸yÅ¸{¢óØ Äƒ2¡¹Ã’ÐŸ¼£ì1Q&oBÜ¤·¼cìr­¼E@Ì3é`›Õî6äÝ3}EÕ£ž
+4¬Q´8ñÔÙUëÞ¿w™:Ž‰½äÅÛ~úôÞƒÇ°JÜŒðòËˆ›gÕQ2û?/¢3›w¿ÿÑ¹÷q^›MmÐ÷Þ1qˆ§a$n1¡ @`K>]ò:¯ƒ’I9n9%Ëb6ö ³—x³®2l7åèÝD]ñ¦“ûo½˜xóˆ÷>þ¯îüíîþŒô1ú`Û®Ã)„üìÌìùãÖÝ³	á•3H6ÿû…¤êã‡ôHª„ýÚ@È„t{ã‘#Iˆ‹FGê’ç8Ýˆsªyd¡4†V›0ƒ:€ ‡„[ÜOiÐ› énµg»¬V6&áB·± ¥%£aÖi,æºØÙ™²à‰›Æ‰ã›Ãõ)X§âÞÚ6yü-Lž´Š5Ü0jÚ¶+%À_ShýJÁ3`‘·~ˆH(d O$äž„N”N`jò,FÆÅ}LC¨ÓÃãx4™¸°9nWSYYVP9£²¶fj™¿ÌWQ¥P22?7Ûž’`Nõ€»¸¨¤´˜-¦%¥Å±Tà8LKBcÈ”“¨i|4'¥¤¸gò¦0»bK²,ˆv'~µâ–ÂÂµÏ/ìh½÷FYæÅmñ3¦6t¬MÊj+ªðW#ÿlûÍÿª®Ú²ùÖ[7l¸uÃ¾J×ÌIÿ!¿ƒ5šòÃûo\6PRSâ­Åº—<sÓØœ`Ù iöj·˜»²ªù©:BJr‹FrqÂ®»êÖqÞ¶¬eÃúUË[¯t”KG–gÐDî@'³€N :IŸyyÞ\¦Mœ 9Ì`ó«yjL5ýgËöl›¬ïs
+c~J´ÊÖ"#¸°v¶‹·~öÓ“í…·ÌÛÓ!Äw=C;Î¾ß5šü¸¡µôÇ¿îzûåÞ-ÄC$³È”®¦¡z|êæj“““@Äg³È4…iõÇ¶ÛÖBë¯Ç/*?¾hf;Ÿ=¾ `<û\ú”N¿Ò½CS¢½8`¬w´	—„”i|¯þ8n(ë”†¤t5:u$JKµYõnMßêÜ9ãíž‹­…V» ÇXÐ¾ªu¥Û
+Šjfµ¸ï*7ÿiNNÚ$ØšBô—Ëžz!*mîOB<$±XÔ„HÌH1ŽÅ|ÓØ¹‡´éª,žÄ6˜IdµG÷HLò…X(Æ¡(£lílwàÞ£Z~Ö¡MrñWZñí4ÍÚõn:jó9gº/!’Ù.6‘ ‰j‘„Ù®HÑõ›I²í…¨[bjl!Fß¶öâ²,9É–âw‹wmåS/}3alÝ’8À•ð,m€l½À±9uÝcmä ¢®‹3\4‚È–ËH0ÌÂ°üoQ½VöÈ–m²-+%ÛoÎ`ƒÓŒ¶0-ÈÑ%ò*Ò¹O,;¸|ËrÄQOßväéöÆ[/:½ÞX^ÒØ|úL—…|¹®¥óÓ®Ÿ°ô¥÷º^ˆÍÚ "L{Á˜ÆHlìŒ(ŒÈ8ŽÍ‡7MÁµ3%è  "ˆÙ¶ìØd‰rÝg¶ìK®7¦ËC§èôçøð¢žéòÆ¯ºÞ‚èZÒJ ½wrùýìä–A½wr=‹…Iô,l,„:ÿû¿¿þ}øøñÃ‡Uõ°¸ñÔ)$[·jÚ©SZ÷ÖÝï~ò«wßûä“wõˆHOÒ°é+tJßˆˆyXC8Æê„(ÕlõÍåôZ¥Q1]K‹ˆ2íSÁ6·le+´Éíê²Ü9&+X-ÎXÜÑÙ.®ÿsÛ/ZÖ}Ð¶â‡ãDò˜Y¸gîÜ=µñBÒa#z¹6×i×IRŽGðèüWwïzu¾.Ym<m `	š;¬ø­a˜`Œ[]ä}FÄægßõ¥‰Å’˜9xó›vw6ZY‘ÅÖ’häQ\hC7›pÜkâø×m=ÛÂ"H…Ø®-dîé½ÚÏÐÆ“ùôÆy›º^|é–™!úè~MÊƒgvœÿP«þèlÌ¿Œ¡A°Àto‚	Äs„#±=E·CQÔp´o*D'§>–ž‚ 7QßmY²e}ÏVUElåfÖ[ýË•e¹öŠ©[w2ã=3¬fþä×]¿„ªîÜ´á{îióûÝÓ*Y½ö´zT\äþ{{Úû"·¥‡Ä’Gß¶¹zîKÝsÃsk9>ò{ñÆ¹KWÏ\têþ-7¼´M,•7ÌœU7gü1?{ÿªùwMž3mþØ’š©þ™éJÖµág1it_à2øÙ ²5xœ–˜@ÈT
+È£Àoa³Ô1ÿ9´b& 5ÆäÏ²Ú¬)2‹|\,x“ÒQ..,.ÕO™Ø‡ü[QÎæ©ÚëíX¯=vxþøãkr†¢—ÜöG‡ve[×ÊWØßÔàx÷ê¢ÓÁÓ^HF„ŸDtEêÁ#OITiÑ\Žs³"fG•
+ú$¤XmY6æ“¢.>ºšÁ/.:Õþåž¶ïGÜ(þäUòY—ëòëŸ’’Ë‘çøÆ…Ñˆ‘Þ@§_Ý=ý®Ý3yé7Ú*.HÃÀ1:ýÊ-ÜC¬I ÒéßÞ=ýîÝ³MoÑVˆ2'ùÚ×‡ÞbœøóýÚ7ï\éô+Ë¹]ìs9Â˜þ ¸¦Óa »«ˆ#ú©?öw>¾É`F»J±ZSôÓ»B9Îè)ŽmÒÿõyœ£9Ý† j¯cõií«4RNlZ ŸéúS×ëøÏ€àÔZM§C‹ ’)H¢àeû?ãüb„¾’§AªMt³•Â¢	f×,’Œ$ùpXÎH8ÙíŒsähT\`ÃÚ§5[nóÎzM±Yo­Ù³¦,¡‹¯là¶^¦7ß^ÎdZÀµÐZH`ç”fB8Äilu¯3\UôŠC?©´é*†Å˜ã,vŠ˜æäZ®|Lnº^ãø®'L$´“Ë·í¼ò±Èüäžî¼I?Kò÷Î‡X÷=K´ZŒ³D«¥ç,1vAò»á‘GBxøán8ôêo¼ºéØ‚Ç6‰ûpR¤8cß>í¸vE»¢ßwmXh[­]úè#íÒj6êfö«fýf˜×m6qÃ6n¸PÔ™é¡M²5ÝðdÅNæ„MÅXZhuŠÍx_ZxwËÊóó7`ãNz“0¢pà3K/cw Ó»/ÐüYð0O6(Î•M9U@.¶©kŠ}x˜º{{2äº²ÙÑÝsNiZÌ‘y°Ø@ä¬dÔ>ú\(á²K®-iîƒì{âpäàÎ¶ö›Ïß”óëGðÆ¢M»vÿïoÄÎ#£éwìl»{çÎ{6®]«ÒÅæ=Ù²¤}¸(¿zï»Ì¯ê¾@'ñ C¹wT
+Gtù¤!bUô¢mqŸÛ’ÞœË•mµgç\åœÄL96§èäÒbl3×±ã×æ´ô[ë<üÄ}K·µæ
+»ê­bÑCÍwþÓ-ë?{@ìxz4³¤4òì±“‰\ÆnÍA§U­ùÍcû?_kØmçÏÂ`È…)Þ‰l×lA×O*Ø%#ûÿ1/püâ«=”2<Ü! Cr‡“0.gŠ;NwsÌK
+¥4“ì–³ˆµ7ÓÑ˜(MÌ‹< µcú]³Ó—¼ñÊ›byçî=»dÝùw=ùä®úÝÓ§ï®ÂZL@gì?ºòí_´7„nýì‘G~ÓºO}êiuÆÞ%·ìÝYŸÐO3½ƒM½¦cÏuEŠ…3§3ßfÌÃO“L¡«”ÛÀ'‹» ;º/ÐüYï­ˆGžêvG¦™ØæŒÍmìX˜ù™è‰GF@†'#×C`°Û=îˆš_ÊÕ¤%°Zˆ G7¨± ñØŸ¤Íiò®Û;:Å±gî»çìÒuç@D¹í›Ã† ˜HÄçM—¯ÀX!l\¿ö“]»Î·j‡µÚ%í™vò\Ížææ=Ó>ñÄýÞë"ÞŸC¤ë!‡^Ån€â³9sš'µ×^ëŸoÔhŸT¼·¸Èï-.ö±“[m%î€/ Ò¼öd„)ÝÌ¹¡&ÛÆî~lXšuµÓ¸yëÈÿø’1S¶Ý©½3jÏ|ÖÚÌÀþ_ »Ûà‰.€,lÿÛ®ÔÄ¾¹Vˆ‹ žæZÕbó~UÝ¹õÛX{’“˜Ø¼ç€è‡ŸzØä1?ÙZë¦5’$y¤\×àì\ýF°ˆ9ø¨©%cNIô*!“È”{o0ñ.gÕ„ÊKï¾íýæ´¦½˜yÿ¡Eá#FÚŸNõùFòùF‘$ÿÂ@Ñ¤ü¥S,9Ã/ýó[öWU¸FùFÑ¬=Â„ôîáä#!>zKÛØIFoÉÒd,ìxŒ8{Oø•îIÉFrˆKzEößaœÇ¤[§ŸvUØÝ 9ÔõS2ŠlÜ­ÿ¿¸{ ×Ò} 8"BCåõêE¨äÅl•ÙÉµüa›Ó'ìÔÁÊ¬° fÛê¡“¬©Ìx}æê'_úŠ‘fÂ¶:´u9Ú4n\ÓTúÞSx‡â0<ð´ØúíçgÎh¿øK«ÈzžÕ=ÿMo_¿!ìi>5]{êwÎì®„­I&yV´Ée¬ƒegZÿ‚…?:ƒ_·ŠOiaí#íœ~ŠYÌAnù)ßYø›oø®Ñÿi}Û„3{n$£×Î®Ø$Ê\!æ-vä6‘2àØ‰>?”?ù0*a®wÖèT‡ÂØr9#'èŠžD@²(a´[@¢^/ÎDášÙñ€ÂÕŒ0¦rŒ¿¸ò!/Å•=8/Þˆ›‹‹JÆõÄËQ›Ã
+‹…s±CöYè}X•–RŠQ—ˆo±~ÿC´jÌœCË›÷Î:|˜``hæ·yFgfNJO)Ï˜Øœk_ÿ—Ù›ÃsæÝRàÿt‰¶8Ü<kO£¸ä§[÷¾V..Ø˜ÿ¬Éw-ØÞ9VÔÆL~½5S{êÕáÎ8º61iô˜ÜO¶6UßÐ8Ï»ò¦.n6IÊpexûDàav÷a	’ÀY0Êa›öº„Â›ã	Æñx³¾ódW¤žêGÂ‰¦Øæ<¯~=ôgÄ¬‚)œ»#w)ËlÏ6²|ä˜Òby„<|XŽ˜%:é¶K2$Á Wûí‚.×ž%Ä&ç`a”ô^HÀÝ›¢ÏÆ{ìC³Ÿdáƒ³g?¸Ð¹›rï=@¯Ü2þMÞÃ†Íð’{>VxÓüù7Õ-XPGö:ÚÞ>;¯£­­#ÐÕ ò‡Ä®ÖÛ}ôö’ÍÍJ®¼wöíŸŸwª­­cÞF–½eïÞ-ÿ ±Û³
+endstream
+endobj
+xref
+0 37
+0000000000 65535 f
+0000000015 00000 n
+0000000631 00000 n
+0000000688 00000 n
+0000003989 00000 n
+0000004084 00000 n
+0000004118 00000 n
+0000004186 00000 n
+0000000184 00000 n
+0000004259 00000 n
+0000004643 00000 n
+0000004717 00000 n
+0000004773 00000 n
+0000009000 00000 n
+0000009033 00000 n
+0000009424 00000 n
+0000009648 00000 n
+0000009727 00000 n
+0000018137 00000 n
+0000018177 00000 n
+0000018210 00000 n
+0000026854 00000 n
+0000026914 00000 n
+0000026947 00000 n
+0000026991 00000 n
+0000027051 00000 n
+0000027200 00000 n
+0000027352 00000 n
+0000028168 00000 n
+0000028663 00000 n
+0000029785 00000 n
+0000030376 00000 n
+0000030627 00000 n
+0000030702 00000 n
+0000030956 00000 n
+0000031031 00000 n
+0000039015 00000 n
+trailer
+<<
+/Root 1 0 R
+/Info 8 0 R
+/ID [<0C64215CAA3BD56EC97665C03B40FAB936F2DA55D3EA723DBB369A59F50217B8> <0C64215CAA3BD56EC97665C03B40FAB936F2DA55D3EA723DBB369A59F50217B8>]
+/Size 37
+>>
+startxref
+48869
+%%EOF
